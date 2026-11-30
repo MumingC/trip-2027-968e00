@@ -1370,15 +1370,15 @@ function kmFrom(a,b){const R=6371,r=Math.PI/180,[la1,lo1]=P[a],[la2,lo2]=P[b],x=
 const rngW=(lo,hi)=>lo===hi?wan(lo):(lo/10000).toFixed(1)+"–"+wan(hi);
 // 每一站：天數、景點（[點, 名稱, 哪天, 一句話, 怎麼去, 花費, 照片, Google 查詢]）、花費
 const SEG={
-  lindau:{stay:"lindau",title:"林道",h1:"林道・波登湖",eyebrow:"第 1 站・7/26–7/30・4 晚",lead:"湖中小島上的老城。以林道為家，坐火車、船和租車去附近玩，最遠到新天鵝堡。",
+  lindau:{stay:"lindau",title:"林道",h1:"林道・波登湖",eyebrow:"第 1 站・7/25–7/29・4 晚",lead:"湖中小島上的老城。以林道為家，坐火車、船和租車去附近玩，最遠到新天鵝堡。",
     tags:["德國","4 晚","有 Bodensee 卡，當地公車火車免費"],photo:()=>SN["sp-1"],more:["de","德南細節：交通票、天氣、人潮"],
-    days:[["7/26（一）","中午 11:05 荷航到慕尼黑，火車約 2.5 小時到林道，休息倒時差"],["7/27（二）","逛島上老城、港口的石獅和燈塔（拉文斯堡遊戲樂園也可以排這天）"],["7/28（三）","林道兒童節：早上在島上老城看小孩遊行；下午去 Pfänder 纜車"],["7/29（四）","Friedrichshafen 機場租 7 人座一天去新天鵝堡，傍晚還車"],["7/30（五）","帶行李坐火車去 Bolzano，中途在 Innsbruck 停 3 小時"]],
+    days:[["7/25（日）","中午 11:05 荷航到慕尼黑，火車約 2.5 小時到林道，休息倒時差"],["7/26（一）","逛島上老城、港口的石獅和燈塔（拉文斯堡遊戲樂園也可以排這天）"],["7/27（二）","Friedrichshafen 機場租 7 人座一天去新天鵝堡，傍晚還車（7/28 是兒童節，所以排前一天）"],["7/28（三）","林道兒童節：早上在島上老城看小孩遊行；下午去 Pfänder 纜車"],["7/29（四）","帶行李坐火車去 Bolzano，中途在 Innsbruck 停 3 小時"]],
     spots:()=>{const de=D.de.spots;return [
       ["lhafen","林道老城與港口","7/28","湖中小島上的老城，港口有石獅和燈塔；7/28 兒童節的遊行就在老城","住島上就走路；住陸側搭公車 5–10 分鐘","免費",SN["sp-1"],"Lindau Hafen"],
       ["pfander","Pfänder 纜車","7/28","在奧地利布雷根茨，上山俯瞰整個波登湖","火車或公車到 Bregenz 約 10–15 分鐘，走到纜車站","來回一家約 €35–45（0.12–0.16 萬）",SN["sp-2"],"Pfänderbahn Bregenz"],
-      ["mecken","拉文斯堡遊戲樂園","7/27","專為小小孩設計，4 歲最適合","開車約 30 分鐘；或火車到 Meckenbeuren 再搭接駁","網路票每人 €42 起，3 歲以下免費（0.5–0.6 萬）",de[1][3][0],"Ravensburger Spieleland"],
-      ["neusch","新天鵝堡","7/29","迪士尼城堡的原型；上坡走 30–40 分鐘，4 歲要背帶","租車開約 1 小時 20 分","大人 €21，18 歲以下免費，要預約；租車一天約 €100–140",de[0][3][0],"Schloss Neuschwanstein"],
-      ["fdh","齊柏林博物館（備案）","7/29","腓特烈港，可以走進興登堡號的復原客艙","火車或船 20–25 分鐘","家庭票約 €29",de[2][3][0],"Zeppelin Museum Friedrichshafen"]];},
+      ["mecken","拉文斯堡遊戲樂園","7/26","專為小小孩設計，4 歲最適合","開車約 30 分鐘；或火車到 Meckenbeuren 再搭接駁","網路票每人 €42 起，3 歲以下免費（0.5–0.6 萬）",de[1][3][0],"Ravensburger Spieleland"],
+      ["neusch","新天鵝堡","7/27","迪士尼城堡的原型；上坡走 30–40 分鐘，4 歲要背帶","租車開約 1 小時 20 分","大人 €21，18 歲以下免費，要預約；租車一天約 €100–140",de[0][3][0],"Schloss Neuschwanstein"],
+      ["fdh","齊柏林博物館（備案）","7/27","腓特烈港，可以走進興登堡號的復原客艙","火車或船 20–25 分鐘","家庭票約 €29",de[2][3][0],"Zeppelin Museum Friedrichshafen"]];},
     cost:[["住宿 4 晚","2.9–6.1 萬","見下面的住宿選擇"],["餐飲","1.4–1.9 萬","約瑞士的一半"],["交通與門票","1.9–2.6 萬","機場到林道、遊戲樂園、Pfänder、新天鵝堡租車加門票"]],sum:"約 6–11 萬"},
   luzern:{stay:"luzern",title:"琉森",h1:"琉森・湖與齒軌火車",eyebrow:"第 2 站・7/30–8/3・4 晚",lead:"湖邊的老城，交通博物館、Rigi 和 Pilatus 兩座登山鐵道，是火車控最開心的一段。",
     tags:["瑞士","4 晚","買半價卡＋免費 Family Card"],photo:()=>D.ch.spots[2][3][0],more:["ch","瑞士交通票怎麼買、怎麼吃最省"],
@@ -1714,29 +1714,29 @@ function picSec(h,L,n){return '<section><h2>'+h+'</h2>'+picCards(L)+note((n?n+""
 function DISIGHTS(v){
   const V=v==="vce";
   return picSec("沿途景點",([
-    ["Innsbruck 黃金屋頂老城","7/30","老城平路，可以推車；"+(V?"中途停 3 小時，行李寄車站":"傍晚可以坐 Nordkette 纜車上山看整座城"),SN["zl-3"],"Goldenes Dachl Innsbruck"]]).concat([
-    ["Seiser Alm 高山草原","8/1","歐洲最大的高山草原，路平、能推車，山屋吃午餐",SN["di-2"],"Seiser Alm Bahn Ortisei"],
+    ["Innsbruck 黃金屋頂老城",V?"7/29":"7/30","老城平路，可以推車；"+(V?"中途停 3 小時，行李寄車站":"傍晚可以坐 Nordkette 纜車上山看整座城"),SN["zl-3"],"Goldenes Dachl Innsbruck"]]).concat([
+    ["Seiser Alm 高山草原",V?"7/31":"8/1","歐洲最大的高山草原，路平、能推車，山屋吃午餐",SN["di-2"],"Seiser Alm Bahn Ortisei"],
     ["Seceda",V?"沒排（備選）":"8/2","坐纜車上去看鋸齒岩峰，山頂風大，待 1–2 小時就好",SN["dl-6"],"Seceda Ortisei"],
-    ["Ritten 百年窄軌小火車",V?"7/31":"8/3","從 Bolzano 坐纜車上去再換小火車，兩個愛火車的會喜歡",SN["di-6"],"Rittner Bahn Oberbozen"],
-    ["Ritten 土金字塔",V?"7/31":"8/3","土柱頂著大石頭的奇特地形，從小火車站走過去",SN["di-7"],"Erdpyramiden Ritten"]].concat(V?[
-    ["威尼斯大運河、Rialto 橋","8/4–8/6","坐 1 號水上巴士沿大運河慢慢看",SN["dv-2"],"Ponte di Rialto"]]:[])),'所有多洛米蒂景點（含 Braies 湖、Tre Cime）沒車、有車怎麼去，見<a class="go" href="#dolo">多洛米蒂</a>頁。');
+    ["Ritten 百年窄軌小火車",V?"7/30":"8/3","從 Bolzano 坐纜車上去再換小火車，兩個愛火車的會喜歡",SN["di-6"],"Rittner Bahn Oberbozen"],
+    ["Ritten 土金字塔",V?"7/30":"8/3","土柱頂著大石頭的奇特地形，從小火車站走過去",SN["di-7"],"Erdpyramiden Ritten"]].concat(V?[
+    ["威尼斯大運河、Rialto 橋","8/3–8/5","坐 1 號水上巴士沿大運河慢慢看",SN["dv-2"],"Ponte di Rialto"]]:[])),'所有多洛米蒂景點（含 Braies 湖、Tre Cime）沒車、有車怎麼去，見<a class="go" href="#dolo">多洛米蒂</a>頁。');
 }
 function FOODPIC(k){
   const L={ch:[
-    ["林道島上老城","7/26–7/29","主街 Maximilianstraße 石板路、彩色老房子，港口有石獅和燈塔；週六早上有市集",SN["sp-1"],"Maximilianstraße Lindau"],
+    ["林道島上老城",k==="vven"?"7/25–7/28":"7/26–7/29","主街 Maximilianstraße 石板路、彩色老房子，港口有石獅和燈塔；週六早上有市集",SN["sp-1"],"Maximilianstraße Lindau"],
     ["琉森老城","琉森 4 晚","Weinmarkt 一帶的廣場，老房子外牆有壁畫，走路就能逛完",SN["fd-8"],"Weinmarkt Luzern"],
     ["卡貝爾橋（Kapellbrücke）","琉森 4 晚","14 世紀的木造廊橋，琉森最有名的地標",D.ch.spots[2][3][0],"Kapellbrücke Luzern"],
     ["起司火鍋（Fondue）","瑞士","麵包沾融化的起司，瑞士經典；小孩多半喜歡",SN["fd-6"],""],
     ["Rösti 馬鈴薯煎餅","瑞士","煎得酥脆的馬鈴薯絲，常配香腸或煎蛋",SN["fd-7"],""]],
   di:[
-    ["Bolzano Piazza delle Erbe 市集",k==="vven"?"7/31 早上":"Bolzano 3 晚","週一到週五 7:00–19:00、週六到下午 1 點（實查）；水果、起司、Speck、麵包",SN["di-4"],"Piazza delle Erbe Bolzano"],
+    ["Bolzano Piazza delle Erbe 市集",k==="vven"?"7/30 早上":"Bolzano 3 晚","週一到週五 7:00–19:00、週六到下午 1 點（實查）；水果、起司、Speck、麵包",SN["di-4"],"Piazza delle Erbe Bolzano"],
     ["Bolzano 拱廊老街（Laubengasse）",k==="vven"?"Bolzano 5 晚":"Bolzano 3 晚","中世紀的拱廊商店街，下雨也能逛",SN["di-5"],"Via dei Portici Bolzano"],
     ["Merano 拱廊老街",k==="vven"?"有空再去":"當天來回","比 Bolzano 小一點、安靜一點，河邊有步道",SN["di-8"],"Lauben Meran"],
     ["Knödel 麵包丸子","南提洛","用麵包做的丸子，有起司、菠菜、Speck 口味，山屋和餐廳都有",SN["fd-2"],""],
     ["Kaiserschmarrn 鬆餅","山屋","撕碎的厚鬆餅撒糖粉、配果醬，小孩最愛",SN["fd-1"],""],
     ["南提洛 Speck 煙燻火腿","南提洛","市集和超市都買得到，配黑麥脆餅當點心",SN["fd-3"],""]]};
   const x=k==="vdi"?[["慕尼黑 Viktualienmarkt 市集","8/5","週一到週六開、週日休；水果、香腸、啤酒花園",SN["fd-5"],"Viktualienmarkt München"]]
-    :k==="vven"?[["威尼斯 Rialto 市集","8/6","早上去，魚市和蔬果攤（營業日未實查）",SN["dv-1"],"Mercato di Rialto"],["Cicchetti 小點心","威尼斯","酒吧櫃台上的一口小麵包，一個一個點，最適合愛吃的人",SN["fd-4"],""]]:[];
+    :k==="vven"?[["威尼斯 Rialto 市集","8/5","早上去，魚市和蔬果攤（營業日未實查）",SN["dv-1"],"Mercato di Rialto"],["Cicchetti 小點心","威尼斯","酒吧櫃台上的一口小麵包，一個一個點，最適合愛吃的人",SN["fd-4"],""]]:[];
   return picSec("吃什麼、逛哪裡",(k==="ch"?L.ch:L.di.concat(x)),k==="ch"?"瑞士外食貴，超市（Coop、Migros）的熟食區很方便。":"市集營業時間見上面的「實查結果」。");
 }
 function ZILSIGHTS(){
@@ -1750,54 +1750,87 @@ function ZILSIGHTS(){
 }
 // 7 人（4 大 3 小）交通方式比較（2026-11-28 KAYAK 實查，只列自排；Muming 2026-11-29 要放上網站）
 // 7/30 林道→Innsbruck 停 2–3 小時→Bolzano（2026-11-29，ÖBB Scotty 2027 暫定時刻）
-// 11 人住宿（2026-11-29 Booking 實查）：整段用 SIS 標記包起來，公開版發布時會整段拿掉
-function LODGE11(w){return "";}
-// 定案 7 人住宿（Booking 2026-11-29 實查），#vven 和地點詳盡介紹共用
+// 11 人住宿（2026-11-29 Booking 實查）：公開版也顯示，不寫親友身分、年齡或住址
+function LODGE11(w){return (()=>{
+  const q=(ci,co)=>"?checkin="+ci+"&checkout="+co+"&group_adults=6&group_children=5&age=12&age=8&age=4&age=13&age=5&no_rooms=1&selected_currency=TWD";
+  const b=(n,p,ci,co)=>'<a href="https://www.booking.com/hotel/it/'+p+'.zh-tw.html'+q(ci,co)+'" target="_blank" rel="noopener">'+n+' ↗</a>';
+  const B=(n,p)=>b(n,p,"2027-07-29","2027-08-03"),V=(n,p)=>b(n,p,"2027-08-03","2027-08-06");
+  const BZ=[
+    {cells:["Bolzano 5 晚<br>公寓",B("Maso Renner","maso-renner"),"Laives，離 Bolzano 6 公里","2 間兩房公寓","<b>有</b>，共用洗衣間（洗衣機＋烘衣機）","免費私人停車","8.9（115 則）","12.7 萬"],cls:"rec"},
+    ["",B("Peter Paul Terrasseapp Burgenblick","peter-paul-terrasseapp-burgenblick"),"Appiano，7.5 公里","一整間 4 房、3 衛浴、125 m²","<b>有</b>，洗衣機＋烘衣機","車庫 2 個車位","10（只有 2 則）","14.6 萬"],
+    ["",B("Stay COOPER Laurenz","residence-laurenz"),"老城，離市中心 350 公尺","2 間兩房、各 2 衛浴","<b>有</b>，洗衣機","有，老城是限行區，車位和費用要先問","8.5","14.5 萬"],
+    ["",B("Regalterhof Eppan","regalterhof-eppan"),"Appiano 郊區，9 公里","3 間兩房公寓","可以，要跟房東借","免費，車位多（評論）","7.8（5 則）","8.2 萬"],
+    ["",B("Versigglhof","versigglhof"),"Appiano 農莊，7.5 公里","3 間公寓，有早餐","沒寫，要問","免費私人停車","9.5","10.3 萬"],
+    ["Bolzano 5 晚<br>飯店",B("Hotel Post Gries","post-gries"),"離市中心 1.6 公里","家庭房＋三人房＋2 間雙人房","沒寫，要問","車庫，每天 10 歐","8.4","15.5 萬"],
+    ["",B("Hotel Raffl","raffl"),"離市中心 5.5 公里","三人房＋2 間家庭套房，含早餐","沒寫，要問","免費","8.4","17.2 萬"]],
+  VE=[
+    {cells:["威尼斯 3 晚<br>公寓",V("Al Campanile Madonna dell'Orto","al-campanile-madonna-dell-orto"),"Cannaregio 北邊，本島","2 間樓中樓公寓，有小花園","<b>有</b>，每間都有洗衣機","—","9.2","6.4 萬"],cls:"rec"},
+    ["",V("Calle Michelangelo","calle-michelangelo"),"Giudecca 島，要坐水上巴士","一房＋兩房、3 衛浴","<b>有</b>，每間都有洗衣機","—","9.3","5.6 萬"],
+    ["",V("Appartamenti del Dose","appartamenti-del-dose"),"Cannaregio，離火車站近","三房＋四房兩間公寓，共 4 衛浴","沒寫，要問","—","8.2","5.2 萬"],
+    ["威尼斯 3 晚<br>飯店",V("Hotel Caprera","capreravenezia"),"Cannaregio，離火車站近","四人房＋2 間三人房","沒寫，要問","—","8.7","4.8 萬"],
+    ["",V("Hotel Guerrato","pensione-guerrato"),"San Polo，Rialto 旁","三人房＋2 間四人房，含早餐","沒寫，要問","—","8.9","6.9 萬"]];
+  return sec((w==="bz"?"住宿：Bolzano 7/29–8/3・5 晚":w==="ve"?"住宿：威尼斯 8/3–8/6・3 晚":"住宿：Bolzano＋威尼斯")+"（11 人：7 人＋同行親友 4 人，2026-11-30 Booking 實查）",
+    '<p>7 人加上同行親友一家 4 人一起住，共 11 人，Booking 用 6 大 5 小查。整棟公寓 11 人住一起最便宜；飯店要分 3 間（5 人、2 人、4 人），貴很多。親友自己開車，Bolzano 要 2 個車位。</p>'+
+    tbl(["地方","住宿","位置","房型","洗衣","停車","評分","總價（含稅）"],(w==="bz"?BZ:w==="ve"?VE:BZ.concat(VE)).concat(w?[]:[
+    {cells:["Bolzano＋威尼斯 8 晚","","","","","","","約 13.0–24.1 萬"],total:7}]))+    note("洗衣：「有」是 Booking 頁面寫明的；「沒寫」不代表沒有，訂之前寫信問。推薦的兩間都有洗衣機。飯店的分房是 Booking 推薦的組合，大多是 4＋4＋3；要剛好 5＋2＋4，訂之前點進去選家庭房。價格未登入；威尼斯觀光稅到現場付，沒有算進去。"));
+})();}
+// 定案 7 人住宿（Booking 2026-11-30 用新日期實查），#vven 和地點詳盡介紹共用
 function DV7ROWS(L){return {li:[
-    {cells:[L+" 4 晚",bk("SiOUX 設計公寓","de/sioux-stilvolles-designapartment-am-bodensee.zh-tw.html","2027-07-26","2027-07-30"),"離林道市中心 2 公里","頂樓整層 78 m²、5 張床（含沙發床）、1 衛浴；<b>有洗衣機</b>、免費停車","8.7（564 則）","7.2 萬"],cls:"rec"},
-    ["",bk("Welcome to Africa am Bodensee","de/welcome-to-africa-am-bodensee.zh-tw.html","2027-07-26","2027-07-30"),"Kressbronn，離林道 8 公里（有火車到林道）","整層 3 房、105 m²、1 衛浴；<b>有洗衣機</b>、免費停車","9.4（11 則）","6.7 萬"],
-    ["",bk("Weich wie Samt am Bodensee","de/weich-wie-samt-am-bodensee.zh-tw.html","2027-07-26","2027-07-30"),"Kressbronn，離林道 8 公里","整層 3 房、105 m²、1 衛浴；<b>有洗衣機</b>、免費停車","8.7（35 則）","7.1 萬"],
-    ["",bk("Poolhaus Bodensee","de/poolhaus-bodensee.zh-tw.html","2027-07-26","2027-07-30"),"離林道 5 公里","2 間 75 m² 套房；<b>有洗衣機</b>、免費停車","9.8（94 則）","8.3 萬（會員價）"]],
+    {cells:[L+" 4 晚",bk("SiOUX 設計公寓","de/sioux-stilvolles-designapartment-am-bodensee.zh-tw.html","2027-07-25","2027-07-29"),"離林道市中心 2 公里；<b>Enzisweiler 火車站走路 1 分鐘</b>，坐 4–6 分鐘直達林道島（Lindau-Insel），約每小時 1 班；Rewe 超市就在對面","頂樓整層 78 m²、5 張床（含沙發床）、1 衛浴；<b>有洗衣機</b>、免費停車","8.7（564 則）","7.2 萬"],cls:"rec"},
+    ["",bk("Welcome to Africa am Bodensee","de/welcome-to-africa-am-bodensee.zh-tw.html","2027-07-25","2027-07-29"),"Kressbronn，離林道 8 公里（有火車到林道）","整層 3 房、105 m²、1 衛浴；<b>有洗衣機</b>、免費停車","9.4（11 則）","6.9 萬"],
+    ["",bk("Weich wie Samt am Bodensee","de/weich-wie-samt-am-bodensee.zh-tw.html","2027-07-25","2027-07-29"),"Kressbronn，離林道 8 公里","整層 3 房、105 m²、1 衛浴；<b>有洗衣機</b>、免費停車","8.7（35 則）","6.7 萬"],
+    ["",bk("Poolhaus Bodensee","de/poolhaus-bodensee.zh-tw.html","2027-07-25","2027-07-29"),"離林道 5 公里","2 間 75 m² 套房；<b>有洗衣機</b>、免費停車","9.8（94 則）","8.5 萬"]],
  bz:[
-    ["Bolzano 5 晚",bk("Accogliente appartamento elegante","it/accogliente-appartamento-elegante-per-vivere-momenti-speciali-in-vacanza.zh-tw.html","2027-07-30","2027-08-04"),"離市中心 2.4 公里，有停車","整層 3 房、2 衛浴、廚房","10","6.3 萬"],
-    ["",bk("Garden Suite","it/garden-suite-bolzano.zh-tw.html","2027-07-30","2027-08-04"),"離市中心 1.3 公里，有停車","整層 2 房、2 衛浴、廚房","9.4","7.2 萬"],
-    ["",bk("Talvera Dream","it/talvera-dream.zh-tw.html","2027-07-30","2027-08-04"),"離市中心 0.5 公里，有車庫","2 房公寓＋1 間套房、頂樓","9.6","8.4 萬"]],
+    ["Bolzano 5 晚",bk("Aster Moments Apt Marie","it/aster-moments-apt-marie.zh-tw.html","2027-07-29","2027-08-03"),"離市中心 4.2 公里，有停車","整層 3 房、2 衛浴、90 m²、廚房","9.1（10 則）","7.0 萬"],
+    ["",bk("Garden Suite","it/garden-suite-bolzano.zh-tw.html","2027-07-29","2027-08-03"),"離市中心 1.3 公里，有停車","整層 2 房、2 衛浴、廚房","9.3","7.7 萬"],
+    ["",bk("Talvera Dream","it/talvera-dream.zh-tw.html","2027-07-29","2027-08-03"),"離市中心 0.5 公里，有車庫","2 房公寓＋1 間套房、頂樓","9.6","9.0 萬"]],
  ve:[
-    ["威尼斯 3 晚",bk("Appartamenti del Dose","it/appartamenti-del-dose.zh-tw.html","2027-08-04","2027-08-07"),"本島，離市中心 1.2 公里","整層 3 房、2 衛浴","8.2","2.4 萬"],
-    ["",bk("La Perla Tolentini Venice","it/la-perla-tolentini-venice.zh-tw.html","2027-08-04","2027-08-07"),"Santa Croce 區，離火車站近","2 間套房（各 2 張大床＋沙發床）","8.9","2.8 萬"],
-    ["",bk("Hotel Caprera","it/capreravenezia.zh-tw.html","2027-08-04","2027-08-07"),"Cannaregio 區，離火車站近","雙人房＋四人房","8.7","3.2 萬"]]};}
+    ["威尼斯 3 晚",bk("Appartamenti del Dose","it/appartamenti-del-dose.zh-tw.html","2027-08-03","2027-08-06"),"本島，離市中心 1.2 公里","整層 3 房、2 衛浴","8.2","2.7 萬"],
+    ["",bk("La Perla Tolentini Venice","it/la-perla-tolentini-venice.zh-tw.html","2027-08-03","2027-08-06"),"Santa Croce 區，離火車站近","2 間套房（各 2 張大床＋沙發床）","8.9","這幾天沒有空房"],
+    ["",bk("Hotel Caprera","it/capreravenezia.zh-tw.html","2027-08-03","2027-08-06"),"Cannaregio 區，離火車站近","雙人房＋四人房","8.7","3.2 萬"]]};}
+// 定案頁的住宿：每站只放推薦一間（2026-11-30 整理）；完整比較在地點詳盡介紹頁
+function DVSTAY(){
+  const q="&group_adults=6&group_children=5&age=12&age=8&age=4&age=13&age=5&no_rooms=1&selected_currency=TWD";
+  const a=(n,p,ci,co,qq)=>'<a href="https://www.booking.com/hotel/'+p+'.zh-tw.html?checkin='+ci+'&checkout='+co+qq+'" target="_blank" rel="noopener">'+n+' ↗</a>';
+  const g=(h,t)=>'<a class="go" href="#'+h+'">'+t+'</a>';
+  return sec("住宿（每站推薦一間，2026-11-30 Booking 實查）",tbl(["地方","推薦","幾個人住","為什麼選它","總價（含稅）","其他選擇"],[
+    ["林道 4 晚<br>7/25–7/29",a("SiOUX 設計公寓","de/sioux-stilvolles-designapartment-am-bodensee","2027-07-25","2027-07-29","&group_adults=4&group_children=3&age=12&age=8&age=4&no_rooms=1&selected_currency=TWD"),"7 人","離市中心 2 公里，<b>門口 100 m 就是 Enzisweiler 火車站</b>，坐 4–6 分鐘到林道島；頂樓整層；有洗衣機、免費停車；8.7 分","7.2 萬",g("lindau","林道介紹")],
+    ["Bolzano 5 晚<br>7/29–8/3",a("Maso Renner","it/maso-renner","2027-07-29","2027-08-03",q),"11 人","2 間兩房公寓；共用洗衣間（洗衣機＋烘衣機）；免費停車；8.9 分","12.7 萬",g("dolo","多洛米蒂介紹")],
+    ["威尼斯 3 晚<br>8/3–8/6",a("Al Campanile Madonna dell'Orto","it/al-campanile-madonna-dell-orto","2027-08-03","2027-08-06",q),"11 人","本島 Cannaregio；2 間樓中樓公寓，每間有洗衣機；9.2 分","6.4 萬",g("venice","威尼斯介紹")]])+
+    note("條件：都要能洗衣服；Bolzano 要 2 個車位（親友自己開車）。Bolzano、威尼斯是 11 人（7 人＋同行親友 4 人）一起住的整段價格。每站的完整比較表（含飯店）在「其他選擇」那欄的地點介紹頁。"));
+}
 function DVINN(){
-  return sec("7/30 火車去 Bolzano、Innsbruck 停 3 小時（7 個人、5 個大箱子）",tbl(["","時間","車次","備註"],[
+  return sec("7/29 火車去 Bolzano、Innsbruck 停 3 小時（7 個人、5 個大箱子）",tbl(["","時間","車次","備註"],[
     {cells:["<b>林道 → Innsbruck</b>","09:19 Lindau-Reutin → 10:12 Feldkirch<br>10:17 Feldkirch → 12:10 Innsbruck","REX 1 → EC 163 Transalpin","Transalpin 有全景車廂，孩子會喜歡；Feldkirch 只有 5 分鐘換車（時刻表顯示到站 2A-B、開車 2 號，看起來是同一個月台；先分工搬箱子）"],cls:"rec"},
     ["Innsbruck 停留","12:10–15:28（約 3 小時 20 分）","","行李放車站置物櫃，走路 15 分鐘到老城：黃金屋頂、Stiftskeller 午餐、Hofgarten 公園"],
-    {cells:["<b>Innsbruck → Bolzano</b>","15:28 → 17:27","RJ 87 直達（往 Bologna）","不用換車；8/19–8/26 不開，7/30 有"],cls:"rec"},
+    {cells:["<b>Innsbruck → Bolzano</b>","15:28 → 17:27","RJ 87 直達（往 Bologna）","不用換車；8/19–8/26 不開，7/29 有"],cls:"rec"},
     ["想停短一點","10:26 Lindau-Reutin → 13:12 Innsbruck（Bregenz 換 RJX，只有 3 分鐘）","S 1 → RJX 867","停約 2 小時 15 分再坐 15:28 RJ 87；Bregenz 換車太趕，帶 5 個箱子不建議"]])+
-    note("時刻是 ÖBB Scotty 2026-11-29 查 2027/7/30 的暫定時刻（標示「Fahrplan 2027 - Änderungen möglich」），出發前要再確認。")+
+    note("時刻是 ÖBB Scotty 2026-11-30 查 2027/7/29 的暫定時刻（標示「Fahrplan 2027 - Änderungen möglich」），出發前要再確認。")+
     ul([
-      "<b>早鳥票什麼時候開賣</b>：ÖBB Sparschiene 最早出發前 6 個月開賣，7/30 的票大約 2027 年 1 月底開始能買，越早越便宜（ÖBB 官網）。只能坐訂的那班車、不能退；Sparschiene Komfort 含劃位、可以退，貴一點。7 個人加 5 個箱子建議買 Komfort 或另外劃位。",
+      "<b>早鳥票什麼時候開賣</b>：ÖBB Sparschiene 最早出發前 6 個月開賣，7/29 的票大約 2027 年 1 月底開始能買，越早越便宜（ÖBB 官網）。只能坐訂的那班車、不能退；Sparschiene Komfort 含劃位、可以退，貴一點。7 個人加 5 個箱子建議買 Komfort 或另外劃位。",
       "<b>票怎麼買比較省（估計）</b>：Feldkirch → Innsbruck 是奧地利國內段，Sparschiene 奧地利票每位大人最多可以帶 4 個 15 歲以下小孩免費；Lindau → Feldkirch 另買區間車票。Innsbruck → Bolzano 是跨國 Sparschiene Europe，大人從約 10–25 歐起，小孩規則不同。7 人三段合計約 160–320 歐（約 0.6–1.1 萬，估計）。",
       "<b>車站置物櫃</b>：Innsbruck Hbf 有 190 格 Tamburi 置物櫃，在北邊地下道、失物招領對面（ÖBB 2025-06 新聞稿）。可以先在 storage.tamburi.at 線上預約。大箱子用 XL（71×41×62 公分，3 小時起 4.30 歐）或 XXL（89×41×62，5.40 歐起），5 個箱子約 22–27 歐；3XL（214 公分高，6.50 歐起）箱子直立可能放 2 個（沒實測）。",
       "<b>車站附近寄放</b>：Bounce 在車站對面的酒吧（7:00–24:00，可放 98 件）、老城附近也有幾家，每件每天約 4.50 歐起（Bounce 2026-11-29）。Radical Storage、LuggageHero、Stasher、Qeepl 也有點，價格差不多。",
       "<b>帶著行李坐著等</b>：車站旁 Sillpark 購物中心有美食街，可以帶箱子坐（未實查）；老城 Stiftskeller（Stiftgasse 1，10:00–23:00，很多廳和大啤酒花園，可訂位 +43 512 57 07 06）適合 7 個人坐久，但走過去要拖行李 15 分鐘，建議先寄放再去。"])+
-    note("7/30 是星期五。"));
+    note("7/29 是星期四。"));
 }
 // 7 人交通自己組（2026-11-29，Muming 要用勾的）：新天鵝堡、去 Bolzano、Bolzano 上山、到威尼斯，費用和時間即時加總
 const TR7={groups:[
   {k:"ns",t:"1. 怎麼去新天鵝堡",d:1,opts:[
-    ["7/30 搬家那天順路去","只有開車去 Bolzano（van 開到底）或開車到慕尼黑（D）才能選；車程算在下一段",[0,0],[0,0],1],
-    ["7/29 林道租 7 人座一天來回","FDH VW Touran 自排 277 美元（KAYAK 2026-11-29；DiscoverCars 9,142 元）＋座椅、油錢、停車約 0.2–0.4 萬（估計）",[1.1,1.3],[3,3],1],
+    ["7/29 搬家那天順路去","只有開車去 Bolzano（van 開到底）或開車到慕尼黑（D）才能選；車程算在下一段",[0,0],[0,0],1],
+    ["7/27 林道租 7 人座一天來回","FDH VW Touran 自排 268 美元（KAYAK 2026-11-30 查 7/27）＋座椅、油錢、停車約 0.2–0.4 萬（估計）",[1.1,1.3],[3,3],1],
     ["坐火車＋公車當天來回","經 Buchloe 換車到 Füssen 再轉公車（估計）",[0.2,0.4],[6,6],0],
     ["不去","",[0,0],[0,0],1]]},
-  {k:"bz",t:"2. 7/30 林道到 Bolzano（帶行李）",d:2,opts:[
+  {k:"bz",t:"2. 7/29 林道到 Bolzano（帶行李）",d:2,opts:[
     ["A：一台 9 人座 van 開到底","Bregenz 車站旁借、威尼斯機場還，2,400 美元（KAYAK 2026-11-29）＋座椅、油錢、過路、停車 2.1 萬（估計）；Bolzano 上山和到威尼斯都用這台",[9.8,9.8],[5,5],1],
     ["F：林道借 9 人座、Bolzano 還（查不到車）","2026-11-29 KAYAK、DiscoverCars 查林道、Bregenz、FDH 借車到 Bolzano 還：只有 5 人座（907–1,142 美元），沒有 7 人座以上",[0,0],[0,0],1],
     ["火車經 Innsbruck","約 5–5.5 小時、換 1–2 次，7 人約 0.7–1.2 萬（估計，2027 票還沒賣）",[0.7,1.2],[5,5.5],0],
-    ["D：開車經新天鵝堡到慕尼黑還車、住 1 晚，7/31 railjet 直達","Transit 9 人座自排 286 美元（KAYAK 2026-11-28）＋油錢 0.3 萬、慕尼黑 2 間房 9,373–11,058 元（Booking 2026-11-29）、railjet 0.4–1.0 萬（估計）。Bolzano 會少住 1 晚，省 1.25–1.7 萬，沒算進來",[2.5,3.3],[7.5,8],1]]},
-  {k:"lc",t:"3. Bolzano 上山（7/31–8/3）",d:0,opts:[
+    ["D：開車經新天鵝堡到慕尼黑還車、住 1 晚，7/30 railjet 直達","Transit 9 人座自排 286 美元（KAYAK 2026-11-28）＋油錢 0.3 萬、慕尼黑 2 間房 9,373–11,058 元（Booking 2026-11-29）、railjet 0.4–1.0 萬（估計）。Bolzano 會少住 1 晚，省 1.25–1.7 萬，沒算進來",[2.5,3.3],[7.5,8],1]]},
+  {k:"lc",t:"3. Bolzano 上山（7/30–8/2）",d:0,opts:[
     ["租 7 人座 3 天","SIXT 市區 VW Caddy Maxi 自排 20,338 元（DiscoverCars 2026-11-29）＋座椅、油錢、停車約 0.8 萬（估計）",[2.8,2.8],[0,0],1],
     ["不租，坐公車","Braies 來回 4–5 小時，Kids Active 集合點要自己坐公車去",[0,0],[0,0],1],
     ["用 A 那台 van","選了 A 才能選，費用已經算在 A",[0,0],[0,0],1]]},
-  {k:"ve",t:"4. 8/4 Bolzano 到威尼斯（帶行李）",d:2,opts:[
+  {k:"ve",t:"4. 8/3 Bolzano 到威尼斯（帶行李）",d:2,opts:[
     ["同一台 van 開到威尼斯機場還","選了 A 才能選，費用已經算在 A；約 3 小時",[0,0],[3,3],1],
     ["Bolzano 借 9 人座、威尼斯機場還","市區 Mercedes Vito 9 人座自排一天 18,962 元（DiscoverCars 2026-11-29）＋油錢、過路約 0.3 萬（估計）；KAYAK 只有手排 Multivan 568 美元",[2.2,2.2],[3,3],1],
     ["火車（Verona 換車）","約 3 小時，7 人約 0.4–0.8 萬（估計）",[0.4,0.8],[3,3],0]]}],
@@ -1830,13 +1863,13 @@ function tr7Upd(save){
   Object.keys(dis).forEach(id=>{const l=box.querySelector('label[data-o="'+id+'"]');if(l){l.style.opacity=dis[id]?.4:1;l.querySelector("input").disabled=dis[id];}});
   if(A){if(get("lc")!==2){set("lc",2);}if(get("ve")!==0){set("ve",0);}}
   else{if(get("lc")===2){set("lc",0);}if(get("ve")===0){set("ve",1);msg.push("沒有 van 開到底，到威尼斯改成 Bolzano 借 9 人座。");}}
-  if(!drive&&get("ns")===0){set("ns",1);msg.push("不是開車去 Bolzano，新天鵝堡沒辦法順路，改成 7/29 林道租車來回。");}
+  if(!drive&&get("ns")===0){set("ns",1);msg.push("不是開車去 Bolzano，新天鵝堡沒辦法順路，改成 7/27 林道租車來回。");}
   if(drive&&(get("ns")===1||get("ns")===2)){set("ns",0);msg.push("開車這條路線會經過新天鵝堡，改成順路去。");}
   let c=[0,0],h=[0,0];const r={};
   TR7.groups.forEach(G=>{const i=get(G.k),o=G.opts[i];r[G.k]=i;c[0]+=o[2][0];c[1]+=o[2][1];h[0]+=o[3][0];h[1]+=o[3][1];});
   const nm=TR7.names[[r.ns,r.bz,r.lc,r.ve].join("-")];
   document.getElementById("tr7-sum").textContent=tr7R(c,"萬")+"、路上 "+tr7R(h,"小時");
-  document.getElementById("tr7-det").textContent=(nm?"就是下表的 "+nm+" 方案。":"自己的組合。")+(r.bz===3?" D 另外 Bolzano 少住 1 晚，省 1.25–1.7 萬。":"")+" 不含 7/26 慕尼黑到林道的火車和威尼斯水上巴士。";
+  document.getElementById("tr7-det").textContent=(nm?"就是下表的 "+nm+" 方案。":"自己的組合。")+(r.bz===3?" D 另外 Bolzano 少住 1 晚，省 1.25–1.7 萬。":"")+" 不含 7/25 慕尼黑到林道的火車和威尼斯水上巴士。";
   document.getElementById("tr7-msg").textContent=msg.join(" ");
   if(save){try{localStorage.setItem("tr7",JSON.stringify(r));}catch(e){}}
 }
@@ -1844,31 +1877,31 @@ function DVTR7(){
   const det=(t,L)=>'<details style="margin:10px 0"><summary style="cursor:pointer;font-weight:700">'+t+'</summary>'+ul(L)+'</details>';
   return sec("自己組交通方式（4 大 3 小、5 個大箱子、只租自排）",tr7HTML()+"<h3>主要組合</h3>"+tbl(["","租車","座椅、油錢、停車","火車票","合計","路上時間（含新天鵝堡）","重點"],[
     {cells:["<b>A. 一台 van 開到底</b><br><small>Bregenz 借、威尼斯還</small>","9 人座 7.7 萬","2.1 萬","0","<b>約 9.8 萬</b>","約 8 小時","行李不用搬，新天鵝堡順路"],cls:"rec"},
-    ["C. 火車帶行李，租車兩次<br><small>林道、Bolzano 各租一次 7 人座</small>","兩次 2.9 萬","1.2 萬","1.1–2.0 萬","約 5.0–6.1 萬","約 11–11.5 小時","7/30 要拖行李換 1–2 次車；新天鵝堡要 7/29 從林道來回"],
+    ["C. 火車帶行李，租車兩次<br><small>林道、Bolzano 各租一次 7 人座</small>","兩次 2.9 萬","1.2 萬","1.1–2.0 萬","約 5.0–6.1 萬","約 11–11.5 小時","7/29 要拖行李換 1–2 次車；新天鵝堡要 7/27 從林道來回"],
     ["D. 現在網站的排法<br><small>慕尼黑還車，railjet 到 Bolzano 再租</small>","兩次 2.9 萬","1.2 萬","0.8–1.8 萬","約 5.7–6.9 萬<br><small>含慕尼黑住 1 晚 0.9–1.1 萬；但 Bolzano 少住 1 晚，省 1.25–1.7 萬</small>","約 10.5–11 小時","railjet 直達不用換車；行李在慕尼黑多搬一次"],
-    ["E. 林道一日租車＋Bolzano 兩次租車<br><small>Bolzano 租 7 人座上山，最後一天換 9 人座開到威尼斯還</small>","三次 4.8 萬","1.5 萬","0.7–1.2 萬","約 6.8–7.5 萬","約 11–11.5 小時","只有 7/30 要拖行李坐火車；到威尼斯不用再搬上火車"],
+    ["E. 林道一日租車＋Bolzano 兩次租車<br><small>Bolzano 租 7 人座上山，最後一天換 9 人座開到威尼斯還</small>","三次 4.8 萬","1.5 萬","0.7–1.2 萬","約 6.8–7.5 萬","約 11–11.5 小時","只有 7/29 要拖行李坐火車；到威尼斯不用再搬上火車"],
     ["全部坐火車、公車","不租","0","1.3–2.4 萬","約 1.3–2.4 萬","約 14–14.5 小時","每天要配合公車；新天鵝堡來回約 6 小時（已算進路上時間）、Braies 來回 4–5 小時"]])+
-    note("金額都是 7 人總價，1 美元約 32 元。合計不含 7/26 慕尼黑到林道的火車和威尼斯水上巴士（每個方案都一樣）。時間是估計，2027 年時刻表還沒出來。")+
+    note("金額都是 7 人總價，1 美元約 32 元。2026-11-30 整趟提前一天，除了 7/27 的 Touran，其他租車價格還是 2026-11-28、11-29 用原本日期查的。合計不含 7/25 慕尼黑到林道的火車和威尼斯水上巴士（每個方案都一樣）。時間是估計，2027 年時刻表還沒出來。")+
     det("租車的來源和價格（點開看）",[
       "A：Bregenz 車站旁（Fritz-Mayer-Platz 1）9 人座自排、放 6 件行李，借到威尼斯機場 2,400 美元（KAYAK 2026-11-29）；或 Friedrichshafen 機場 Mercedes Vito 8 人座自排、放 4 件，2,418 美元（KAYAK 2026-11-28）",
-      "C：7/29 FDH VW Touran 7 人座自排 277 美元（KAYAK 2026-11-29；DiscoverCars 9,142 元）；8/1–8/4 SIXT Bolzano 市區 VW Caddy Maxi 7 人座自排 20,338 元（DiscoverCars 2026-11-29，KAYAK 沒有這台），原地還車",
-      "D：FDH → 慕尼黑 Transit 9 人座自排 286 美元＋Bolzano 同 C 的 Caddy Maxi；慕尼黑 7/30 住 1 晚 2 間房：Grand Hotel Palladium 9,373 元、Hotel Wetterstein 11,058 元（Booking 2026-11-29）",
-      "E：7/29 FDH Touran 同 C；Bolzano SIXT Caddy Maxi 7 人座自排 3 天 20,338 元（同 C）；8/4 Bolzano 市區借 Mercedes Vito 9 人座自排、威尼斯機場還，一天 18,962 元（DiscoverCars 2026-11-29）。KAYAK 同路線 9 人座只有手排 VW Multivan 568 美元",
+      "C：7/27 FDH VW Touran 7 人座自排 268 美元（KAYAK 2026-11-30）；7/31–8/3 SIXT Bolzano 市區 VW Caddy Maxi 7 人座自排 20,338 元（DiscoverCars 2026-11-29，KAYAK 沒有這台），原地還車",
+      "D：FDH → 慕尼黑 Transit 9 人座自排 286 美元＋Bolzano 同 C 的 Caddy Maxi；慕尼黑 7/29 住 1 晚 2 間房：Grand Hotel Palladium 9,373 元、Hotel Wetterstein 11,058 元（Booking 2026-11-29）",
+      "E：7/27 FDH Touran 同 C；Bolzano SIXT Caddy Maxi 7 人座自排 3 天 20,338 元（同 C）；8/3 Bolzano 市區借 Mercedes Vito 9 人座自排、威尼斯機場還，一天 18,962 元（DiscoverCars 2026-11-29）。KAYAK 同路線 9 人座只有手排 VW Multivan 568 美元",
       "B（慕尼黑還車、Innsbruck 再借）不可行，已拿掉",
       "F（林道借 9 人座、經新天鵝堡開到 Bolzano 還）：2026-11-29 KAYAK、DiscoverCars 查林道、Bregenz、FDH 到 Bolzano 甲地乙地都只有 5 人座（907–1,142 美元），沒有 7 人座以上，暫時不可行",
       "7 人座自排休旅車比較便宜（林道 VW Tayron 1,222 美元、Bregenz Peugeot 5008 1,637 美元），但 7 人坐滿只放 1–2 件行李，A 不能用",
       "手排更便宜：Bolzano SIXT Caddy Maxi 手排 19,037 元、KAYAK 火車站旁 VW Caddy 525 美元、Multivan 9 人座 575 美元",
       "不建議：Verona 借車要往回走；慕尼黑直接借到威尼斯 9 人座 2,173 美元起；Bolzano 機場沒有 7 人座以上的車"])+
     det("每天怎麼走、路上時間怎麼算、停車要注意（點開看）",[
-      "A：7/30 林道坐 10 分鐘火車到 Bregenz 取車 → 新天鵝堡（約 1.5 小時）→ Bolzano（約 3.5 小時）；山上都開這台；8/4 開約 3 小時到威尼斯機場還。路上約 8 小時",
-      "E：7/29 林道租車一天去新天鵝堡（來回約 3 小時）；7/30 火車經 Innsbruck 到 Bolzano（約 5–5.5 小時）；Bolzano 租 7 人座上山；8/4 還 7 人座、換 9 人座，開約 3 小時到威尼斯機場還車，再坐水上巴士或公車進城。路上約 11–11.5 小時",
-      "C：7/29 林道租車一天去新天鵝堡（來回約 3 小時，不帶行李）；7/30 火車經 Innsbruck 到 Bolzano（約 5–5.5 小時）；8/1–8/4 Bolzano 租車上山；8/4 火車約 3 小時到威尼斯。路上約 11–11.5 小時（新天鵝堡來回 3 小時＋火車 8–8.5 小時）",
-      "D：7/30 開車經新天鵝堡到慕尼黑（約 4 小時）、住 1 晚；7/31 railjet 直達 Bolzano（約 3 小時 50 分）；8/4 火車約 3 小時到威尼斯。路上約 11 小時",
+      "A：7/29 林道坐 10 分鐘火車到 Bregenz 取車 → 新天鵝堡（約 1.5 小時）→ Bolzano（約 3.5 小時）；山上都開這台；8/3 開約 3 小時到威尼斯機場還。路上約 8 小時",
+      "E：7/27 林道租車一天去新天鵝堡（來回約 3 小時）；7/29 火車經 Innsbruck 到 Bolzano（約 5–5.5 小時）；Bolzano 租 7 人座上山；8/3 還 7 人座、換 9 人座，開約 3 小時到威尼斯機場還車，再坐水上巴士或公車進城。路上約 11–11.5 小時",
+      "C：7/27 林道租車一天去新天鵝堡（來回約 3 小時，不帶行李）；7/29 火車經 Innsbruck 到 Bolzano（約 5–5.5 小時）；7/31–8/3 Bolzano 租車上山；8/3 火車約 3 小時到威尼斯。路上約 11–11.5 小時（新天鵝堡來回 3 小時＋火車 8–8.5 小時）",
+      "D：7/29 開車經新天鵝堡到慕尼黑（約 4 小時）、住 1 晚；7/30 railjet 直達 Bolzano（約 3 小時 50 分）；8/3 火車約 3 小時到威尼斯。路上約 11 小時",
       "「路上時間」＝搬家日的車程和火車時間，再加上去新天鵝堡的路程（A、D 是搬家順路，C、E 和全火車要另外從林道來回）；不含等車、轉車、參觀和 Bolzano 上山的時間（每個方案都一樣）",
       "林道 → Bolzano：經 Innsbruck 最順（約 5–5.5 小時、換 1–2 次）；經慕尼黑換 railjet 約 6.5 小時、換 1 次；經 Landeck 轉公車約 7 小時、換 3 次以上，不建議。7 人約 0.7–1.2 萬",
       "Bolzano → 威尼斯：約 3 小時，Verona 換車，7 人約 0.4–0.8 萬；慕尼黑 → Bolzano railjet 7 人約 0.4–1.0 萬。2027 年 7 月的票還沒開賣，都是估計",
       "van 大約 1.9 公尺高，很多地下停車場限高 1.9–2 公尺，Bolzano 住宿要選戶外車位或先問；Bolzano 老城是 ZTL 限行區；在義大利開車要帶國際駕照"])+
-    note("2026-11-29 全家選了 C：7/29 林道租車去新天鵝堡、7/30 火車、Bolzano 租 7 人座 3 天、8/4 火車到威尼斯。"));
+    note("2026-11-29 全家選了 C：7/27 林道租車去新天鵝堡、7/29 火車、Bolzano 租 7 人座 3 天、8/3 火車到威尼斯。"));
 }
 // 德義版（威尼斯回）：Bolzano 租車、威尼斯還車（2026-11-25）
 // 林道住幾晚的三種排法（2026-11-26，Muming 要和家人討論）
@@ -1892,11 +1925,11 @@ function DVLI(){
 }
 function DVCAR(){
   return sec("租車：兩次，都是 7 人座自排、原地還車",tbl(["日期","車","怎麼走"],[
-    {cells:["7/29（四）","Friedrichshafen 機場 VW Touran 7 人座自排，一天","林道坐火車或計程車約 25 分鐘到機場取車，開約 1.5 小時到新天鵝堡，下午開回來還車；不帶行李"],cls:"rec"},
-    ["7/31（六）","不用車","Bolzano 市集、Ritten 纜車和小火車"],
-    {cells:["8/1–8/4","Bolzano 市區 SIXT VW Caddy Maxi 7 人座自排，3 天","8/1 Seiser Alm、8/2 Braies 湖＋Funbob、8/3 Val Gardena（Kids Active）；8/4 早上還車再坐火車去威尼斯"],cls:"rec"}])+
-    ul(["7/29：KAYAK 277 美元（約 0.9 萬），DiscoverCars 9,142 元（2026-11-29 查）",
-      "8/1–8/4：DiscoverCars 20,338 元（2026-11-29 查，KAYAK 沒有這台）；手排便宜一點（19,037 元）",
+    {cells:["7/27（二）","Friedrichshafen 機場 VW Touran 7 人座自排，一天","林道坐火車或計程車約 25 分鐘到機場取車，開約 1.5 小時到新天鵝堡，下午開回來還車；不帶行李"],cls:"rec"},
+    ["7/30（五）","不用車","Bolzano 市集、Ritten 纜車和小火車"],
+    {cells:["7/31–8/3","Bolzano 市區 SIXT VW Caddy Maxi 7 人座自排，3 天","7/31 逛完週六市集取車去 Seiser Alm、8/1 Braies 湖＋Funbob、8/2 Val Gardena（Kids Active）；8/3 早上還車再坐火車去威尼斯"],cls:"rec"}])+
+    ul(["7/27：KAYAK VW Touran 268 美元（約 0.86 萬，2026-11-30 查 7/27）",
+      "7/31–8/3：DiscoverCars 20,338 元（2026-11-29 查的是 8/1–8/4，日期前移一天後沒重查）；KAYAK 2026-11-30 查 7/31–8/3 只有手排 VW Caddy 525 美元（約 1.7 萬）",
       "4 歲、8 歲要兒童座椅，租車時加訂；座椅、油錢、停車、過路費兩次合計約 1.0–1.2 萬（估計）",
       "Bolzano 老城是 ZTL 限行區，住宿要選有停車位的，Caddy Maxi 約 1.9 公尺高，地下停車場要先問限高；在義大利開車要帶國際駕照",
       "Braies 湖 7–9 月開車進去要先上網預約停車"])+
@@ -1905,30 +1938,30 @@ function DVCAR(){
 // 7 人預算（2026-11-29 定案 4-5-3）
 function DVCOST(){
   return sec("預估花費（4 大 3 小・7 人、15 天・12 晚）",tbl(["項目","金額","說明"],[
-    ["機票","約 27.9 萬","荷航慕尼黑進、威尼斯出：大人票價實查（2026-11-25），兒童票估計；坐土航約 25.8 萬"],
-    ["住宿 12 晚","15.4–19.9 萬","林道 6.7–8.3 萬（有洗衣機）、Bolzano 6.3–8.4 萬、威尼斯 2.4–3.2 萬（Booking 2026-11-29 實查，7 人）"],
-    ["租車","2.9–3.2 萬","7/29 林道 Touran 一天 0.9 萬、8/1–8/4 Bolzano Caddy Maxi 2.0 萬（實查）；座椅、油錢、停車、過路費另計在交通"],
-    ["交通","3.6–5.3 萬","慕尼黑機場 → 林道火車、7/30 林道 → Innsbruck → Bolzano 火車（0.6–1.1 萬）、8/4 Bolzano → 威尼斯火車（0.4–0.8 萬）、威尼斯水上巴士 3 天票、機場來回、租車的座椅油錢停車（約 1.0–1.2 萬）；都是估計"],
+    ["機票","約 27.9 萬","荷航慕尼黑進、威尼斯出：大人票價 2026-11-25 實查的是 7/25 去、8/7 回，改成 7/24 去、8/6 回還沒重查；兒童票估計；坐土航約 25.8 萬"],
+    ["住宿 12 晚","16.4–20.7 萬","林道 6.7–8.5 萬（有洗衣機）、Bolzano 7.0–9.0 萬、威尼斯 2.7–3.2 萬（Booking 2026-11-30 用新日期實查，7 人）"],
+    ["租車","2.9–3.2 萬","7/27 林道 Touran 一天 0.9 萬、7/31–8/3 Bolzano Caddy Maxi 2.0 萬（實查）；座椅、油錢、停車、過路費另計在交通"],
+    ["交通","3.6–5.3 萬","慕尼黑機場 → 林道火車、7/29 林道 → Innsbruck → Bolzano 火車（0.6–1.1 萬）、8/3 Bolzano → 威尼斯火車（0.4–0.8 萬）、威尼斯水上巴士 3 天票、機場來回、租車的座椅油錢停車（約 1.0–1.2 萬）；都是估計"],
     ["門票、活動","3–4 萬","新天鵝堡、Pfänder、Seiser Alm 和 Ritten 纜車、Kids Active 2 人（一天 78 歐起）、Children's afternoon、Braies 划船、Funbob、總督宮、Innsbruck 寄行李（估計）"],
     ["餐飲","7–9 萬","7 人 13 天；Bolzano 公寓有廚房，可以自己煮幾餐（估計）"],
     ["其他","1.2–2.0 萬","7 人旅平險、網路、桃園機場來回（估計）"],
-    {cells:["合計","約 61–71 萬",""],total:1}])+
-    note("機票（大人）、住宿、租車是實查，其他是估計；1 歐元約 36 元、1 美元約 32 元。坐土航的話合計約 59–69 萬。"));
+    {cells:["合計","約 62–72 萬",""],total:1}])+
+    note("機票（大人）、住宿、租車是實查，其他是估計；1 歐元約 36 元、1 美元約 32 元。坐土航的話合計約 60–70 萬。"));
 }
 // 太太看到的兩個孩子行程：Panaraida、Funbob（2026-11-25）
 function DIKIDS(v){
   const V=v==="vce",s=(t,u)=>'<a href="'+u+'" target="_blank" rel="noopener">'+t+' ↗</a>';
   return sec("太太看到的三個備選",tbl(["","在哪裡、玩什麼","怎麼排","來源（2026-11-25 查）"],[
     {cells:["<b>"+gmq("Panaraida 冒險步道","Panaraida Monte Pana")+"</b>","Santa Cristina 的 Monte Pana，就在 Ortisei 隔壁村。12 個用木頭等自然材料做的關卡：木頭小馬、玩水區（可以野餐）、樹屋、大鞦韆、溜滑梯、坐籃子的小纜車、迷宮、尋寶遊戲；2024 年拿到南提洛「年度家庭健行地點」。3 歲到 12 歲都能玩",
-      (V?"沒排進去；想去的話 8/2 下午代替 Seiser Alm":"排在 7/31 下午（到 Ortisei 之後），或 8/2 早上代替 Seceda")+"。從 Ortisei 坐公車到 Santa Cristina 再上 Monte Pana；交通方式、步道長度和開放時間官網沒寫，未實查",
+      (V?"沒排進去；想去的話 7/31 下午代替 Seiser Alm":"排在 7/31 下午（到 Ortisei 之後），或 8/2 早上代替 Seceda")+"。從 Ortisei 坐公車到 Santa Cristina 再上 Monte Pana；交通方式、步道長度和開放時間官網沒寫，未實查",
       s("valgardena.it 介紹","https://www.valgardena.it/it/vacanze-estive-dolomiti/famiglie/panaraida/")+"、"+s("得獎消息","https://www.valgardena.it/it/news-val-gardena/dettaglio/la-panaraida-vince-il-premio-destinazione-escursionistica-per-famiglie-dellanno-in-alto-adige/")],cls:"rec"},
     ["<b>"+gmq("Funbob 山地滑車","Funbob Haunold Innichen")+"</b>","San Candido（Innichen）的 Haunold 山，靠近 Tre Cime。1,750 公尺長、架在鋁軌上的滑車，南提洛最長的夏季滑車。2026 年 5/23–10/18 開，旺季 9:00–18:30；一趟大人 21.5 歐、18 歲以下 15 歐；未滿 3 歲不能坐（2025 年的規定）",
-      "離 Ortisei 開車約 1.5 小時（估計），沒有車很難排。"+(V?"<b>已排在 8/4</b>，租車，跟 Braies 湖同一天；4 歲要大人陪坐（未滿 3 歲才不能坐）":"租車的話可以跟 Tre Cime 排同一天，代替 Seceda；坐火車、公車的排法就不建議"),
+      "離 Ortisei 開車約 1.5 小時（估計），沒有車很難排。"+(V?"<b>已排在 8/1</b>，租車，跟 Braies 湖同一天；4 歲要大人陪坐（未滿 3 歲才不能坐）":"租車的話可以跟 Tre Cime 排同一天，代替 Seceda；坐火車、公車的排法就不建議"),
       s("Drei Zinnen 官網","https://www.dreizinnen.com/en/the-experience/in-summer/funbob.html")],
     ["<b>"+gmq("Braies 湖（Lago di Braies）","Lago di Braies")+"</b>","Val Pusteria 的 Prags 山谷，綠色湖水、木船，是多洛米蒂最有名的湖。環湖步道約 3.5 公里、大致平坦（估計 1 小時多），可以租木船划。<b>2026 年 7/1–9/15 早上 9 點到下午 4 點，開車進山谷要先上網預約停車位</b>（6 月開放預約），或坐要預約的接駁公車 439（從 Monguelfo 出發）",
-      "離 Ortisei 開車約 1.5 小時（估計）；Funbob 在同一條山谷再往東約 30 分鐘，可以排同一天。"+(V?"<b>已排在 8/4</b>，租車，先上網預約停車位":"租車的話代替 Seceda 那天")+"。坐大眾運輸要火車轉火車再轉預約公車，單程 2.5–3 小時（估計），不建議",
+      "離 Ortisei 開車約 1.5 小時（估計）；Funbob 在同一條山谷再往東約 30 分鐘，可以排同一天。"+(V?"<b>已排在 8/1</b>，租車，先上網預約停車位":"租車的話代替 Seceda 那天")+"。坐大眾運輸要火車轉火車再轉預約公車，單程 2.5–3 小時（估計），不建議",
       s("預約停車（P4）","https://www.pragsparking.mts-online.com/en")+"、"+s("整理文章","https://www.in-moments.com/dolomites/how-to-visit-lago-di-braies")+"（非官方；2027 年規定要再查 prags.bz）"]])+
-    note((V?"Braies 湖和 Funbob 已排進 8/4（租車），Panaraida 還沒排。":"三個地方都還沒排進上面的每日行程，看要不要換掉哪一天。Braies 湖和 Funbob 有車才好去，最好排同一天。")+"Funbob 的價錢是 2026 年的；規定未滿 3 歲不能坐，4 歲應該可以由大人陪著坐，到現場再確認。"));
+    note((V?"Braies 湖和 Funbob 已排進 8/1（租車），Panaraida 還沒排。":"三個地方都還沒排進上面的每日行程，看要不要換掉哪一天。Braies 湖和 Funbob 有車才好去，最好排同一天。")+"Funbob 的價錢是 2026 年的；規定未滿 3 歲不能坐，4 歲應該可以由大人陪著坐，到現場再確認。"));
 }
 function DICAR(){
   return sec("另一種交通：林道租車、慕尼黑還車（不住 Innsbruck）",tbl(["日期","改成"],[
@@ -1944,7 +1977,7 @@ function DICAR(){
 function DIBODY(v){
   const L='<a class="go" href="#lindau">林道</a>',V=v==="vce";
   const MU='<a class="go" href="#munich">慕尼黑</a>';
-  const head=V?[["7/25（日）","飛機上","晚上 23:55 荷航從桃園出發，在阿姆斯特丹轉機"],["7/26（一）",L,"中午 11:05 到慕尼黑，坐火車約 2.5 小時到林道，休息倒時差"]]
+  const head=V?[["7/24（六）","飛機上","晚上 23:55 荷航從桃園出發，在阿姆斯特丹轉機"],["7/25（日）",L,"中午 11:05 到慕尼黑，坐火車約 2.5 小時到林道，休息倒時差"]]
     :[["7/25（日）","飛機上","晚上 23:25 長榮從桃園直飛慕尼黑"],["7/26（一）",L,"清晨 07:35 到慕尼黑，火車約 2.5 小時到林道，休息倒時差"]];
   const ibk=[{cells:["7/30（五）","Innsbruck","火車約 3 小時：林道坐 10 分鐘到 Bregenz 換車（一天約有一班直達）；下午逛"+gmq("黃金屋頂老城","Goldenes Dachl Innsbruck")+"、"+gmq("Maria-Theresien-Straße","Maria-Theresien-Straße Innsbruck")+"，傍晚可以坐"+gmq("Nordkette 纜車","Nordkettenbahnen Innsbruck")+"上山看整座城"],cls:"rec"}];
   const seiser="坐纜車上 "+gmq("Seiser Alm 高山草原","Seiser Alm Bahn Ortisei")+"：路平，可以推車；山屋吃午餐（Knödel 麵包丸子、Kaiserschmarrn 鬆餅）";
@@ -1955,51 +1988,51 @@ function DIBODY(v){
   const day="火車當天來回 "+gmq("Merano","Merano")+"（約 40 分鐘，拱廊老街、溫泉、河邊步道）或 "+gmq("Brixen","Bressanone")+"（約 30 分鐘，主教座堂、老城）";
   const merano=gmq("Merano","Merano")+" 老城（拱廊老街、河邊步道）和"+gmq("溫泉","Terme Merano");
   const mid=V?[
-    {cells:["7/31（六）","Bolzano","早上逛"+erbe+"（週六 7:00–13:00）和 Piazza della Vittoria 週六大市集；下午坐"+ritten+"；傍晚走"+lauben+"和"+gmq("Talfer 河邊步道","Passeggiata del Talvera Bolzano")],cls:"rec"},
-    {cells:["8/1（日）","Bolzano","早上在 Bolzano 取 7 人座車，開約 50 分鐘到 Ortisei；全家"+seiser+"；傍晚開回 Bolzano"],cls:"rec"},
-    {cells:["8/2（一）","Bolzano","開車約 1.5 小時到"+gmq("Braies 湖","Lago di Braies")+"（停車要先上網預約），環湖步道平、可以划船；下午往東約 30 分鐘坐"+gmq("Funbob 山地滑車","Funbob Haunold Innichen")+"（4 歲要大人陪坐），傍晚開回 Bolzano（約 1.5 小時）"],cls:"rec"},
-    {cells:["8/3（二）","Bolzano","開車到 Val Gardena：8、12 歲參加 "+diSrc("Kids Active","https://www.valgardena.it/en/addresses/detail/base/poi/st-ulrich-groeden/val-gardena-kids-active/ECBC29B8E4E11413F88976EC7D52B590/")+" 一整天（9:30–16:30，自己帶午餐，前一天 18:00 前報名，集合點每天不同）；大人帶 4 歲逛 Ortisei 步行街，下午去 "+gmq("Children's afternoon","Piazza S. Antonio Ortisei")+"（2026 年是週二 14:30–18:00）；接完孩子開回 Bolzano"],cls:"rec"}]:[
+    {cells:["7/30（五）","Bolzano","早上逛"+erbe+"（週一到週六早上都有）；下午坐"+ritten+"；傍晚走"+lauben+"和"+gmq("Talfer 河邊步道","Passeggiata del Talvera Bolzano")],cls:"rec"},
+    {cells:["7/31（六）","Bolzano","早上先逛 Piazza della Vittoria 週六大市集，再取 7 人座車，開約 50 分鐘到 Ortisei；下午全家"+seiser+"；傍晚開回 Bolzano"],cls:"rec"},
+    {cells:["8/1（日）","Bolzano","開車約 1.5 小時到"+gmq("Braies 湖","Lago di Braies")+"（停車要先上網預約），環湖步道平、可以划船；下午往東約 30 分鐘坐"+gmq("Funbob 山地滑車","Funbob Haunold Innichen")+"（4 歲要大人陪坐），傍晚開回 Bolzano（約 1.5 小時）"],cls:"rec"},
+    {cells:["8/2（一）","Bolzano","開車到 Val Gardena：8、12 歲參加 "+diSrc("Kids Active","https://www.valgardena.it/en/addresses/detail/base/poi/st-ulrich-groeden/val-gardena-kids-active/ECBC29B8E4E11413F88976EC7D52B590/")+" 一整天（9:30–16:30，自己帶午餐，前一天 18:00 前報名，集合點每天不同）；大人帶 4 歲逛 Ortisei 步行街，"+gmq("Children's afternoon","Piazza S. Antonio Ortisei")+" 2026 年是週二下午，這次碰不到，2027 年日期公布後再看；接完孩子開回 Bolzano"],cls:"rec"}]:[
     {cells:["7/31（六）","Ortisei","Innsbruck 坐直達 railjet 約 2 小時到 Bolzano，再坐 350 號公車約 1 小時上山（也可以在 Ponte Gardena 下車轉公車）；傍晚逛 Ortisei 步行街（木雕店）"],cls:"rec"},
     {cells:["8/1（日）","Ortisei",seiser],cls:"rec"},
     {cells:["8/2（一）","Bolzano","早上"+seceda+"；下午坐 350 號公車約 1 小時下山到 Bolzano（每小時一班），傍晚逛"+lauben],cls:"rec"},
     {cells:["8/3（二）","Bolzano","早上"+otzi+"；下午坐"+ritten],cls:"rec"},
     ["8/4（三）","Bolzano","早上逛"+erbe+"；下午"+day+"（Brixen 週三有農夫市集）"]];
   const tail=V?[
-    {cells:["8/4（三）","威尼斯","早上在 Bolzano 還車，坐火車約 3 小時到威尼斯 Santa Lucia 車站（Verona 換車，帶行李）；放好行李，傍晚坐"+gmq("1 號水上巴士","Vaporetto Linea 1 Venezia")+"沿大運河看夕陽"],cls:"rec"},
-    {cells:["8/5（四）","威尼斯",gmq("聖馬可廣場","Piazza San Marco")+"、"+gmq("總督宮","Palazzo Ducale Venezia")+"（先上網訂票）；中午熱，回住處休息，傍晚再出門吃 Cicchetti"],cls:"rec"},
-    {cells:["8/6（五）","威尼斯","早上逛"+gmq("Rialto 市集","Mercato di Rialto")+"（魚市、蔬果）和"+gmq("Rialto 橋","Ponte di Rialto")+"；下午從 Fondamente Nove 坐水上巴士到"+gmq("Burano 彩色島","Burano")+"（單程約 40 分鐘，估計）"],cls:"rec"},
-    ["8/7（六）","飛機上","坐機場公車或水上巴士到機場；荷航 11:45 或 14:00 起飛，在阿姆斯特丹轉機"],
-    ["8/8（日）","—","下午 14:55 到桃園"]]:[
+    {cells:["8/3（二）","威尼斯","早上在 Bolzano 還車，坐火車約 3 小時到威尼斯 Santa Lucia 車站（Verona 換車，帶行李）；放好行李，傍晚坐"+gmq("1 號水上巴士","Vaporetto Linea 1 Venezia")+"沿大運河看夕陽"],cls:"rec"},
+    {cells:["8/4（三）","威尼斯",gmq("聖馬可廣場","Piazza San Marco")+"、"+gmq("總督宮","Palazzo Ducale Venezia")+"（先上網訂票）；中午熱，回住處休息，傍晚再出門吃 Cicchetti"],cls:"rec"},
+    {cells:["8/5（四）","威尼斯","早上逛"+gmq("Rialto 市集","Mercato di Rialto")+"（魚市、蔬果）和"+gmq("Rialto 橋","Ponte di Rialto")+"；下午從 Fondamente Nove 坐水上巴士到"+gmq("Burano 彩色島","Burano")+"（單程約 40 分鐘，估計）"],cls:"rec"},
+    ["8/6（五）","飛機上","坐機場公車或水上巴士到機場；荷航 11:45 或 14:00 起飛，在阿姆斯特丹轉機"],
+    ["8/7（六）","—","下午 14:55 到桃園"]]:[
     ["8/5（四）","慕尼黑","Bolzano 坐直達 railjet 約 3 小時 50 分到慕尼黑（10:36 或 12:34 開）；下午 "+gmq("Viktualienmarkt 市集","Viktualienmarkt München")+"、瑪麗恩廣場"],
     ["8/6（五）","慕尼黑",gmq("德意志博物館","Deutsches Museum München")+"或"+gmq("交通館","Verkehrszentrum Deutsches Museum")+"（老火車、電車）；整理行李"],
     ["8/7（六）","飛機上","S-Bahn 約 40 分鐘到機場；12:00 長榮直飛"],
     ["8/8（日）","—","清晨 06:35 到桃園"]];
-  return sec("每日行程（7 月 25 日出發，15 天・12 晚）",tbl(["日期","住","安排"],head.concat(V?[
-    ["7/27（二）",L,"逛"+gmq("島上老城","Maximilianstraße Lindau")+"、港口的石獅和燈塔；兒童節前一天，島上已經很熱鬧"],
+  return sec("每日行程（"+(V?"7 月 24 日":"7 月 25 日")+"出發，15 天・12 晚）",tbl(["日期","住","安排"],head.concat(V?[
+    ["7/26（一）",L,"逛"+gmq("島上老城","Maximilianstraße Lindau")+"、港口的石獅和燈塔；想多玩可以加博登湖遊船"],
+    {cells:["7/27（二）",L,"早上在 Friedrichshafen 機場租 7 人座（林道坐火車或計程車約 25 分鐘），開約 1.5 小時到"+gmq("新天鵝堡","Schloss Neuschwanstein")+"（門票先上網訂時段）；下午開回來還車"],cls:"rec"},
     ["7/28（三）",L,"<b>林道兒童節</b>：早上看小孩遊行；下午 "+gmq("Pfänder 纜車","Pfänderbahn Bregenz")],
-    {cells:["7/29（四）",L,"早上在 Friedrichshafen 機場租 7 人座（林道坐火車或計程車約 25 分鐘），開約 1.5 小時到"+gmq("新天鵝堡","Schloss Neuschwanstein")+"（門票先上網訂時段）；下午開回來還車"],cls:"rec"},
-    {cells:["7/30（五）","Bolzano","坐火車到 Bolzano，中間在 Innsbruck 停約 3 小時（班次和寄放行李見下面）：09:19 林道 → 12:10 Innsbruck，逛"+gmq("黃金屋頂老城","Goldenes Dachl Innsbruck")+"、吃午餐；15:28 直達 RJ → 17:27 Bolzano"],cls:"rec"}]:[
+    {cells:["7/29（四）","Bolzano","坐火車到 Bolzano，中間在 Innsbruck 停約 3 小時（班次和寄放行李見下面）：09:19 林道 → 12:10 Innsbruck，逛"+gmq("黃金屋頂老城","Goldenes Dachl Innsbruck")+"、吃午餐；15:28 直達 RJ → 17:27 Bolzano"],cls:"rec"}]:[
     ["7/27（二）",L,gmq("拉文斯堡遊戲樂園","Ravensburger Spieleland")],
     ["7/28（三）",L,"<b>林道兒童節</b>：早上看小孩遊行；下午 "+gmq("Pfänder 纜車","Pfänderbahn Bregenz")],
     ["7/29（四）",L,"島上老城散步、博登湖遊船；新天鵝堡想去就這天當天來回"]],V?[]:ibk,mid,tail))+
-    note("Ortisei 和 Bolzano 都在義大利的南提洛，德語、義語都通。火車與公車時間已對照 2026 年的時刻表（見下面「實查結果」），"+(V?"":"Innsbruck 那兩段是估計；")+"2027 年的時刻表還沒定案，訂票前用 ÖBB／DB 再確認。"+(V?"Kids Active 收 6–12 歲，2027 年哪幾天開還沒公布，先排週二，公布後可能要和 8/2 對調；2026 年一人一天 78 歐（住合作住宿 40 或 60 歐），至少 3 人開團；Children's afternoon 2026 年一人 15–20 歐（2026-11-25 查 valgardena.it）。Rialto 市集的營業日、Bolzano 到 Val Gardena 的車程沒有實查。":""))+
-    ul((V?["2026-11-29 定案：阿公阿嬤同行，7 個人（4 大 3 小）；林道 4、Bolzano 5、威尼斯 3，只換 2 次住處",
-      "交通：7/29 林道租 7 人座一天去新天鵝堡（不帶行李）；7/30 帶行李坐火車，在 Innsbruck 停 3 小時；Bolzano 租 7 人座 3 天上山；8/4 坐火車到威尼斯。林道借車開到 Bolzano 還只查到 5 人座（2026-11-29），所以這樣拆"]:["為什麼住 Innsbruck：林道到 Ortisei 一天坐完要 6.5–7 小時，拆成兩天，每天約 3 小時；Innsbruck 老城也值得逛。不想多換一次住處，可以租車（見下面）"]).concat([
+    note("Ortisei 和 Bolzano 都在義大利的南提洛，德語、義語都通。火車與公車時間已對照 2026 年的時刻表（見下面「實查結果」），"+(V?"":"Innsbruck 那兩段是估計；")+"2027 年的時刻表還沒定案，訂票前用 ÖBB／DB 再確認。"+(V?"Kids Active 收 6–12 歲，2027 年哪幾天開還沒公布，先排 8/2（週一），公布後可能要和 8/1 對調；2026 年一人一天 78 歐（住合作住宿 40 或 60 歐），至少 3 人開團；Children's afternoon 2026 年一人 15–20 歐（2026-11-25 查 valgardena.it）。Rialto 市集的營業日、Bolzano 到 Val Gardena 的車程沒有實查。":""))+
+    ul((V?["2026-11-29 定案：阿公阿嬤同行，7 個人（4 大 3 小）；林道 4、Bolzano 5、威尼斯 3，只換 2 次住處。2026-11-30 整趟提前一天：7/24 出發、8/7 回到台灣",
+      "交通：7/27 林道租 7 人座一天去新天鵝堡（不帶行李，7/28 是兒童節所以排在前一天）；7/29 帶行李坐火車，在 Innsbruck 停 3 小時；Bolzano 租 7 人座 3 天上山；8/3 坐火車到威尼斯。林道借車開到 Bolzano 還只查到 5 人座（2026-11-29），所以這樣拆"]:["為什麼住 Innsbruck：林道到 Ortisei 一天坐完要 6.5–7 小時，拆成兩天，每天約 3 小時；Innsbruck 老城也值得逛。不想多換一次住處，可以租車（見下面）"]).concat([
       V?"為什麼 5 晚都住 Bolzano：不用拖行李上山，每天開車上去（到 Ortisei 約 50 分鐘）；Bolzano 住宿比 Ortisei 便宜一半，市集、老街走路就到":"為什麼山上只住 2 晚：Seiser Alm、Seceda 都是坐纜車上去，各半天到一天就看到多洛米蒂最有名的景色；Ortisei 8 月很貴，吃和逛又都在 Bolzano，所以 Bolzano 住 3 晚",
-      V?"Seiser Alm、Braies 湖＋Funbob、Kids Active 三天用車，7/31 和 8/4 不用車，所以只租 8/1–8/4 三天":"為什麼 15 天：長榮從慕尼黑直飛回台 8/6 沒有、8/7 有，和德南版一樣"])))+
-  (V?sec("交通怎麼選的",'<p>7/29 林道租車去新天鵝堡、7/30 火車經 Innsbruck、Bolzano 租 7 人座 3 天、8/4 火車到威尼斯。其他走法的費用和時間比較，還有可以自己勾選組合的計算器，在 <a class="go" href="#vtr">交通選擇</a> 頁。</p>')+DVINN():"")+DISIGHTS(v)+DIKIDS(v)+FOODPIC(V?"vven":"vdi")+
+      V?"Seiser Alm、Braies 湖＋Funbob、Kids Active 三天用車，7/30 和 8/3 不用車，所以只租 7/31–8/3 三天":"為什麼 15 天：長榮從慕尼黑直飛回台 8/6 沒有、8/7 有，和德南版一樣"])))+
+  (V?sec("交通怎麼選的",'<p>7/27 林道租車去新天鵝堡、7/29 火車經 Innsbruck、Bolzano 租 7 人座 3 天、8/3 火車到威尼斯。其他走法的費用和時間比較，還有可以自己勾選組合的計算器，在 <a class="go" href="#vtr">交通選擇</a> 頁。</p>')+DVINN():"")+DISIGHTS(v)+DIKIDS(v)+FOODPIC(V?"vven":"vdi")+
   (V?DVCAR():DICAR())+
   DICHECK(v)+
   (V?sec("機票（7 人）",tbl(["走法","去程","回程","每位大人","7 人合計"],[
     {cells:["荷航（想坐的）","桃園 23:55 → 阿姆斯特丹 → 慕尼黑 11:05（隔天）","威尼斯 11:45 或 14:00 → 阿姆斯特丹 → 桃園 14:55（隔天）","42,849 元","<b>約 27.9 萬</b>"],cls:"rec"},
     ["土航","桃園 21:15 → 伊斯坦堡 → 慕尼黑 09:20","威尼斯 09:40 → 伊斯坦堡 → 桃園 07:55","39,637 元","約 25.8 萬"]])+
-    note("每位大人的票價是 2026-11-25 用 Google 機票查的（荷航班次 11-26 查）。7 人合計是估計：4 位大人和 12 歲算大人票，8 歲、4 歲的兒童票先用大人的 75% 算；訂票時再實查。荷航比土航多約 2 萬，但不用在伊斯坦堡轉機，回程可以選 14:00 起飛。"))
+    note("每位大人的票價是 2026-11-25 用 Google 機票查的（荷航班次 11-26 查），當時查的是 7/25 去、8/7 回；2026-11-30 改成 7/24 去、8/6 回之後還沒重查（KAYAK 還查不到這麼遠的班次）。7 人合計是估計：4 位大人和 12 歲算大人票，8 歲、4 歲的兒童票先用大人的 75% 算；訂票時再實查。荷航比土航多約 2 萬，但不用在伊斯坦堡轉機，回程可以選 14:00 起飛。"))
    :sec("機票（2026-11-24 實查）",tbl(["方向","航班","起飛 → 抵達（當地時間）","整趟每位大人"],[
     {cells:["去 7/25","長榮直飛慕尼黑","23:25 → 隔天 07:35",""],cls:"rec"},
     {cells:["回 8/7","長榮直飛台北","12:00 → 隔天 06:35","<b>48,849 元</b>"],cls:"rec"}])+
     note("和德南版同一張票。一家五口約 22 萬。")))+
-  sec(V?"住宿（7 人、2 間房或一整間，2026-11-29 用 Booking 實查）":"住宿（2026-11-24、11-25 用 Booking 實查）",tbl(["地方","住宿","位置","房型","評分","總價（含稅）"],(V?(()=>{const R=DV7ROWS(L);return R.li.concat(R.bz,R.ve,[
-    {cells:["合計 12 晚","","","","","約 15.4–19.9 萬"],total:5}])})():[
+  (V?DVSTAY():sec(V?"住宿（7 人、2 間房或一整間，2026-11-30 用 Booking 實查）":"住宿（2026-11-24、11-25 用 Booking 實查）",tbl(["地方","住宿","位置","房型","評分","總價（含稅）"],(V?(()=>{const R=DV7ROWS(L);return R.li.concat(R.bz,R.ve,[
+    {cells:["合計 12 晚","","","","","約 16.4–20.7 萬"],total:5}])})():[
     [L+" 4 晚","和瑞士版一樣","","","",'2.9–6.3 萬（<a class="go" href="#lindau">林道介紹</a>）']]).concat(V?[]:[
     ["Innsbruck 1 晚",bk("Alexander","at/alexander-innsbruck.zh-tw.html","2027-07-30","2027-07-31"),"離市中心 1 公里","整層 2 房、65 m²、廚房","9.0","1.0 萬"],
     ["",bk("myQuartier City Chalets","at/myquartier-city-chalets.zh-tw.html","2027-07-30","2027-07-31"),"離市中心 1.1 公里","整層 2 房、60 m²、廚房","8.6",V?"0.9 萬":"1.0 萬"],
@@ -2013,8 +2046,7 @@ function DIBODY(v){
     ["慕尼黑 2 晚",bk("Novotel Suites München Parkstadt Schwabing","de/suitehotelmunchenparkstadtschwabing.zh-tw.html","2027-08-05","2027-08-07"),"北邊 Schwabing","兩間家庭套房","8.0","1.1 萬"],
     ["",bk("gambino hotel WERKSVIERTEL","de/gambino-werksviertel.zh-tw.html","2027-08-05","2027-08-07"),"東站旁，離市中心 2.6 公里","家庭房＋單人房","8.5","1.1 萬"],
     {cells:["合計 12 晚","","","","","約 14–20 萬"],total:5}]))+
-    note(V?"4 大 3 小（Booking 用 12、8、4 歲、2 間房查），價格含稅、未登入；不列青年旅館、上下舖和共用衛浴。林道只列有洗衣機和停車的（之前列的三間飯店都沒寫可以洗衣服）。Bolzano 只列有停車位的（要租車）。威尼斯本島沒有車，行李要自己拖過橋，住離火車站近的比較輕鬆。":"2 大 3 小（Booking 用 12、8、3 歲查，老么實際 4 歲）、一間房查，不列青年旅館、上下舖和共用衛浴。Ortisei 是 8 月旺季，2 晚就要 5.4–6.7 萬（3 晚約 7.0–8.4 萬）；同樣 3 晚 Bolzano 只要 3.2–4.7 萬。"))+
-  (V?LODGE11():"")+
+    note(V?"4 大 3 小（Booking 用 12、8、4 歲、2 間房查），價格含稅、未登入；不列青年旅館、上下舖和共用衛浴。林道只列有洗衣機和停車的（之前列的三間飯店都沒寫可以洗衣服）。Bolzano 只列有停車位的（要租車）。威尼斯本島沒有車，行李要自己拖過橋，住離火車站近的比較輕鬆。":"2 大 3 小（Booking 用 12、8、3 歲查，老么實際 4 歲）、一間房查，不列青年旅館、上下舖和共用衛浴。Ortisei 是 8 月旺季，2 晚就要 5.4–6.7 萬（3 晚約 7.0–8.4 萬）；同樣 3 晚 Bolzano 只要 3.2–4.7 萬。")))+
   sec("小孩子適合嗎？",tbl(["站","4 歲","8、12 歲"],[
     [L,"兒童節遊行、遊戲樂園、Pfänder 纜車都可以","都可以"],
     ["Innsbruck","老城平路，可以推車；Nordkette 纜車可以","黃金屋頂、坐纜車上山"],
@@ -2030,18 +2062,18 @@ function DIBODY(v){
     ["其他","0.8–1.9 萬","旅平險、網路、桃園機場來回"],
     {cells:["合計",V?"約 44–57 萬":"約 45–55 萬",""],total:1}])+
     note("機票和住宿是實查，其他是經驗估計。")))+
-  '<section class="cols"><div><h2>好處</h2>'+ul(V?["只換 2 次住處（林道 → Bolzano → 威尼斯），行李少搬","多洛米蒂的鋸齒岩峰，坐纜車就看得到，不用爬山","吃和逛最多：Innsbruck 老城、Bolzano 的市集和拱廊老街，最後再加上威尼斯整座老城","7/30 坐火車經 Innsbruck，Transalpin 有全景車廂"]
+  '<section class="cols"><div><h2>好處</h2>'+ul(V?["只換 2 次住處（林道 → Bolzano → 威尼斯），行李少搬","多洛米蒂的鋸齒岩峰，坐纜車就看得到，不用爬山","吃和逛最多：Innsbruck 老城、Bolzano 的市集和拱廊老街，最後再加上威尼斯整座老城","7/29 坐火車經 Innsbruck，Transalpin 有全景車廂"]
       :["多洛米蒂的鋸齒岩峰，坐纜車就看得到，不用爬山","Bolzano 吃得最好：義大利菜加南提洛菜，市集、拱廊老街都在走路範圍；路上還順便逛 Innsbruck 老城","去回都長榮直飛，和德南版同一張票","沒有少女峰那種年齡、身高限制"])+
-    '</div><div><h2>要注意</h2>'+ul(V?["7/30、8/4 要帶 5 個大箱子坐火車（Feldkirch 只有 5 分鐘換車，Verona 也要換車）","要租兩次車，山上 3 天每天來回開 1–3 小時","去回都要在阿姆斯特丹轉機","8 月的威尼斯很熱、人很多，推車常常要抬","兩個愛火車的孩子少了德意志博物館"]
+    '</div><div><h2>要注意</h2>'+ul(V?["7/29、8/3 要帶 5 個大箱子坐火車（Feldkirch 只有 5 分鐘換車，Verona 也要換車）","要租兩次車，山上 3 天每天來回開 1–3 小時","去回都要在阿姆斯特丹轉機","8 月的威尼斯很熱、人很多，推車常常要抬","兩個愛火車的孩子少了德意志博物館"]
       :["換 4 次住處（林道 → Innsbruck → Ortisei → Bolzano → 慕尼黑），比瑞士版、德南版多兩次；租車的話可以少住 Innsbruck","Ortisei 8 月住宿很貴，要早訂","Tre Cime、Braies 湖離 Ortisei 遠，沒有車不排"])+'</div></section>'+
   (!V?sec('和<a class="go" href="#vven">威尼斯回</a>比',tbl(["","慕尼黑回","威尼斯回"],[
     ["住哪裡","林道 4、Innsbruck 1、Ortisei 2、Bolzano 3、慕尼黑 2","林道 4、Bolzano 5、威尼斯 3（7 人）"],
     ["最後幾晚","慕尼黑 2 晚：Viktualienmarkt 市集、德意志博物館","威尼斯 3 晚：運河、Rialto 市集、整座老城"],
-    ["離開山區","8/5 Bolzano → 慕尼黑直達，3 小時 50 分","8/4 Bolzano → 威尼斯火車，約 3 小時"],
+    ["離開山區","8/5 Bolzano → 慕尼黑直達，3 小時 50 分","8/3 Bolzano → 威尼斯火車，約 3 小時"],
     ["去回","長榮直飛，約 14 小時","荷航經阿姆斯特丹轉機"],
     ["機票","約 22 萬（5 人）","約 27.9 萬（7 人）"],
-    ["住宿 12 晚","14–20 萬（5 人）","15.4–19.9 萬（7 人）"],
-    {cells:["合計","約 45–55 萬（5 人）","約 61–71 萬（7 人）"],total:1}])):"");
+    ["住宿 12 晚","14–20 萬（5 人）","16.4–20.7 萬（7 人）"],
+    {cells:["合計","約 45–55 萬（5 人）","約 62–72 萬（7 人）"],total:1}])):"");
 }
 function ZILBODY(){
   const L='<a class="go" href="#lindau">林道</a>';
@@ -2104,26 +2136,26 @@ function ZILBODY(){
 // 多洛米蒂景點頁（2026-11-25）：德義版會去的地方和太太看到的備選，比較沒車／有車、4 歲能不能去
 KIND.dolo="alp";
 D.dolo={short:"多洛米蒂",name:"多洛米蒂景點",render(){
-  heroPlain("義大利南提洛・多洛米蒂・定案住 Bolzano 5 晚（7/30–8/4）","多洛米蒂景點","定案行程住在 Bolzano，8/1–8/4 租 7 人座每天開車上山。下面是會去的地方和備選：哪些坐纜車就到、哪些要開車、4 歲能不能去。",["坐纜車不用爬山","有車才去得了的另外標"],SN["dl-6"]);
+  heroPlain("義大利南提洛・多洛米蒂・定案住 Bolzano 5 晚（7/29–8/3）","多洛米蒂景點","定案行程住在 Bolzano，7/31–8/3 租 7 人座每天開車上山。下面是會去的地方和備選：哪些坐纜車就到、哪些要開車、4 歲能不能去。",["坐纜車不用爬山","有車才去得了的另外標"],SN["dl-6"]);
   const V='<a class="go" href="#vven">定案行程</a>';
   return sec("一張表看完",tbl(["景點","從哪裡去","沒有車","有車","4 歲","待多久","定案排在"],[
-    {cells:["<b>Kids Active（8、12 歲）＋Children's afternoon（4 歲）</b>","Val Gardena，Bolzano 開車約 50 分鐘到 Ortisei","公車約 1 小時","約 50 分鐘","Kids Active 收 6–12 歲；4 歲去 Ortisei 的 Children's afternoon","一整天","8/3"],cls:"rec"},
-    {cells:["<b>Seiser Alm 高山草原</b>","Bolzano 開車約 50 分到 Ortisei，再坐纜車上去","可以（公車）","約 50 分鐘","最適合：路平、能推車、有遊樂場","半天到一天","8/1"],cls:"rec"},
+    {cells:["<b>Kids Active（8、12 歲）＋Children's afternoon（4 歲）</b>","Val Gardena，Bolzano 開車約 50 分鐘到 Ortisei","公車約 1 小時","約 50 分鐘","Kids Active 收 6–12 歲；4 歲的 Children's afternoon 2026 年在週二，這次碰不到","一整天","8/2"],cls:"rec"},
+    {cells:["<b>Seiser Alm 高山草原</b>","Bolzano 開車約 50 分到 Ortisei，再坐纜車上去","可以（公車）","約 50 分鐘","最適合：路平、能推車、有遊樂場","半天到一天","7/31"],cls:"rec"},
     {cells:["<b>Seceda 鋸齒岩峰</b>","Ortisei 坐兩段纜車，約 20–30 分鐘","可以","—","可以，但山頂有懸崖、沒欄杆，要用背帶","1–2 小時","備選"],cls:"rec"},
     ["<b>Panaraida 冒險步道</b>","Santa Cristina 的 Monte Pana，Ortisei 隔壁村","坐公車（未實查）","很近","3–12 歲都能玩：小馬、玩水、樹屋、溜滑梯","半天","備選（天氣不好時代替 Seceda）"],
-    ["<b>Ritten 小火車＋土金字塔</b>","Bolzano 坐纜車 12 分鐘，換小火車 18 分鐘（實查）","可以","—","可以","半天","7/31"],
-    ["<b>Braies 湖</b>","Val Pusteria 的 Prags 山谷","不建議（單程 2.5–3 小時）","約 1.5 小時；7/1–9/15 早上 9 點到下午 4 點要先預約停車（2026 年規定）","環湖步道大致平坦，可以划木船","半天","8/2"],
-    ["<b>Funbob 山地滑車</b>","San Candido（Innichen）","不建議","約 1.5 小時；和 Braies 湖排同一天","未滿 3 歲不能坐（2025 年規定）","1–2 小時","8/2"],
+    ["<b>Ritten 小火車＋土金字塔</b>","Bolzano 坐纜車 12 分鐘，換小火車 18 分鐘（實查）","可以","—","可以","半天","7/30"],
+    ["<b>Braies 湖</b>","Val Pusteria 的 Prags 山谷","不建議（單程 2.5–3 小時）","約 1.5 小時；7/1–9/15 早上 9 點到下午 4 點要先預約停車（2026 年規定）","環湖步道大致平坦，可以划木船","半天","8/1"],
+    ["<b>Funbob 山地滑車</b>","San Candido（Innichen）","不建議","約 1.5 小時；和 Braies 湖排同一天","未滿 3 歲不能坐（2025 年規定）","1–2 小時","8/1"],
     ["<b>Tre Cime 三峰</b>","Misurina 上去，最後一段是收費山路","不建議","約 2 小時（估計）","環山步道約 10 公里，4 歲走不完；在停車場附近看就好","半天","有車才考慮"]])+
     note("車程、步道長度標「估計」或沒有寫來源的，是一般情況，還沒實查。Braies 湖和 Funbob 的規定見"+V+"頁的「太太看到的三個備選」。"))+
   picSec("照片",[
-    ["Seiser Alm 高山草原","8/1","歐洲最大的高山草原，路平、能推車",SN["di-2"],"Seiser Alm Bahn Ortisei"],
+    ["Seiser Alm 高山草原","7/31","歐洲最大的高山草原，路平、能推車",SN["di-2"],"Seiser Alm Bahn Ortisei"],
     ["Seceda","備選","坐纜車上去看鋸齒岩峰，早上天氣比較穩",SN["dl-6"],"Seceda Ortisei"],
-    ["Braies 湖","8/2","綠色湖水、木船；7/1–9/15 白天要預約停車",SN["dl-1"],"Lago di Braies"],
+    ["Braies 湖","8/1","綠色湖水、木船；7/1–9/15 白天要預約停車",SN["dl-1"],"Lago di Braies"],
     ["Tre Cime 三峰","有車才去","多洛米蒂最有名的三座岩峰",SN["dl-2"],"Tre Cime di Lavaredo"],
-    ["San Candido（Funbob）","8/2","Funbob 山地滑車在這個小鎮旁邊的 Haunold 山",SN["dl-4"],"Funbob Haunold Innichen"],
-    ["Ritten 百年窄軌小火車","7/31","從 Bolzano 坐纜車上去再換小火車",SN["di-6"],"Rittner Bahn Oberbozen"],
-    ["Ritten 土金字塔","7/31","土柱頂著大石頭的奇特地形",SN["di-7"],"Erdpyramiden Ritten"]],"Panaraida 沒有找到可以用的照片。")+
+    ["San Candido（Funbob）","8/1","Funbob 山地滑車在這個小鎮旁邊的 Haunold 山",SN["dl-4"],"Funbob Haunold Innichen"],
+    ["Ritten 百年窄軌小火車","7/30","從 Bolzano 坐纜車上去再換小火車",SN["di-6"],"Rittner Bahn Oberbozen"],
+    ["Ritten 土金字塔","7/30","土柱頂著大石頭的奇特地形",SN["di-7"],"Erdpyramiden Ritten"]],"Panaraida 沒有找到可以用的照片。")+
   sec("怎麼選",ul(["<b>不租車</b>：Seiser Alm、Seceda、Ritten 小火車都坐纜車或火車就到，"+V+"的每日行程就是這樣排；Panaraida 留給天氣不好的那天",
     "<b>Bolzano 租車</b>（見"+V+"頁）：山上那兩天可以把 Seceda 換成 Braies 湖＋Funbob 一日遊",
     "<b>Tre Cime</b>：最有名，但離 Ortisei 最遠，4 歲走不完步道，排不下就算了"]))+
@@ -2289,9 +2321,9 @@ function vMapSec(rk,title){
 Object.assign(P,{venice:[45.4408,12.3155,"威尼斯"],vce:[45.5053,12.3519,"威尼斯機場"]});
 Object.assign(LDIR,{venice:"left",vce:"right"});
 ROUTE.vven={stops:[["lindau","4 晚"],["bolzano","5 晚"],["venice","3 晚"]],ends:["muc","vce"],endT:{muc:"慕尼黑機場・抵達",vce:"威尼斯機場・回台"},spots:["neusch","ibk","ortisei","merano"],
-  legs:[MUCIN,["lindau","neusch","day","7/29 租車約 1.5 小時",1,1],["lindau","ibk","land","7/30 火車約 2 小時 50 分",1],["ibk","bolzano","land","Innsbruck 停 3 小時，直達 RJ 約 2 小時",1],["bolzano","ortisei","day","租車約 50 分",1,1],
-    ["bolzano","merano","day","火車約 40 分",1,1],["bolzano","venice","land","8/4 火車約 3 小時（Verona 換車）",1],["venice","vce","land","公車或水上巴士 30–60 分",1,1]],
-  note:"慕尼黑進、威尼斯出；林道 4 晚（7/29 租車去新天鵝堡），7/30 火車經 Innsbruck 到 Bolzano 住 5 晚（租車上山），8/4 火車到威尼斯住 3 晚。"};
+  legs:[MUCIN,["lindau","neusch","day","7/27 租車約 1.5 小時",1,1],["lindau","ibk","land","7/29 火車約 2 小時 50 分",1],["ibk","bolzano","land","Innsbruck 停 3 小時，直達 RJ 約 2 小時",1],["bolzano","ortisei","day","租車約 50 分",1,1],
+    ["bolzano","merano","day","火車約 40 分",1,1],["bolzano","venice","land","8/3 火車約 3 小時（Verona 換車）",1],["venice","vce","land","公車或水上巴士 30–60 分",1,1]],
+  note:"慕尼黑進、威尼斯出；林道 4 晚（7/27 租車去新天鵝堡），7/29 火車經 Innsbruck 到 Bolzano 住 5 晚（租車上山），8/3 火車到威尼斯住 3 晚。"};
 // ---------- 其他版本（2026-11-25 拆頁）：#cmp 只放總覽（比較表、怎麼選、愛吃逛老街），四個版本各自一頁 ----------
 KIND.cmp="alp";KIND.vde="alp";KIND.vdi="alp";KIND.at="alp";KIND.w15="alp";KIND.vven="alp";KIND.vtr="alp";KIND.vzil="alp";
 // 版本代號 → 頁面網址（#at、#w15 沿用舊網址）
@@ -2372,7 +2404,7 @@ function DSBODY(){
 const VLIST=[["ch","瑞士版","蘇黎世進出・林道 4、琉森 4、少女峰 3・國泰經香港或新航經新加坡（原本的主行程，2026-11-29 收進其他版本）","約 35–57 萬"],
              ["de","德南版","慕尼黑進出・林道 4、Garmisch 3、慕尼黑 5・去回都直飛","約 40–50 萬"],
              ["di","德義版（慕尼黑回）","慕尼黑進出・林道 4、Innsbruck 1、Ortisei 2、Bolzano 3、慕尼黑 2・去回都直飛","約 45–55 萬"],
-             ["dv","德義版（威尼斯回）・定案","7 人・慕尼黑進、威尼斯出・林道 4、Bolzano 5、威尼斯 3・荷航經阿姆斯特丹轉機","約 61–71 萬（7 人）"],
+             ["dv","德義版（威尼斯回）・定案","7 人・慕尼黑進、威尼斯出・林道 4、Bolzano 5、威尼斯 3・荷航經阿姆斯特丹轉機","約 62–72 萬（7 人）"],
              ["zl","Zillertal 組合","慕尼黑進出・林道 4、Zillertal 3、Bolzano 4、慕尼黑 1・去回都直飛","約 41–53 萬"],
              ["at","德奧版","慕尼黑進、維也納出・林道 4、薩爾斯堡 3、Hallstatt 1、維也納 3・去回都直飛","約 40–53 萬"],
              ["wa","家人 A 版","慕尼黑進、蘇黎世出・後半段和瑞士版一樣","約 47–64 萬"]];
@@ -2405,7 +2437,7 @@ D.vdi={short:"德義版（慕尼黑回）",name:"德義版（慕尼黑回）",re
 try{if(!location.hash) history.replaceState(null,"","#vven");}catch(e){}
 home=(h=>function(){return vbar("ch")+h();})(home);
 D.vtr={short:"交通選擇",name:"交通選擇（7 人）",render(){heroPlain("2027 年 7 月底・4 大 3 小・5 個大箱子","交通選擇","林道到 Bolzano、Bolzano 到威尼斯、去新天鵝堡，每一段可以怎麼走、要多少錢、路上多久。2026-11-29 全家選了 C。",["選了 C","交通約 5.0–6.1 萬"],SN["dh-dv"]);return DVTR7()+note('<a class="go" href="#vven">← 回到定案行程</a>');}};
-D.vven={short:"德義版（威尼斯回）",name:"德義版（威尼斯回）",render(){return vpage("dv",()=>DIBODY("vce"),()=>heroPlain("2027 年 7 月底・15 天・12 晚・慕尼黑進、威尼斯出","德義版（威尼斯回）：林道＋多洛米蒂＋威尼斯","2026-11-29 定案，阿公阿嬤同行 7 個人：林道 4 晚（含 7/28 兒童節，7/29 租車去新天鵝堡），7/30 坐火車經 Innsbruck 到 Bolzano 住 5 晚（租 7 人座去 Seiser Alm、Braies 湖、Kids Active），8/4 坐火車到威尼斯住 3 晚，從威尼斯飛回台灣。",["阿姆斯特丹轉機","只換 2 次住處","7 人約 59–71 萬"],SN["dh-dv"]));}};
+D.vven={short:"德義版（威尼斯回）",name:"德義版（威尼斯回）",render(){return vpage("dv",()=>DIBODY("vce"),()=>heroPlain("2027 年 7 月底・15 天・12 晚・慕尼黑進、威尼斯出","德義版（威尼斯回）：林道＋多洛米蒂＋威尼斯","2026-11-29 定案、11-30 改成 7/24 出發，阿公阿嬤同行 7 個人：林道 4 晚（7/27 租車去新天鵝堡，含 7/28 兒童節），7/29 坐火車經 Innsbruck 到 Bolzano 住 5 晚（租 7 人座去 Seiser Alm、Braies 湖、Kids Active），8/3 坐火車到威尼斯住 3 晚，8/6 從威尼斯飛回台灣。",["阿姆斯特丹轉機","只換 2 次住處","7 人約 60–72 萬"],SN["dh-dv"]));}};
 D.vzil={short:"Zillertal 組合",name:"Zillertal 組合",render(){return vpage("zl",ZILBODY,()=>heroPlain("2027 年 7 月底・15 天・12 晚・慕尼黑進出","Zillertal 組合：林道＋Zillertal＋Bolzano","林道住 4 晚過兒童節，之後到奧地利 Zillertal 山谷的 Mayrhofen 住 3 晚，再到 Bolzano 住 4 晚（當天來回 Seiser Alm），最後在慕尼黑住 1 晚。路上分成兩段，不用一次坐太久。",["去回都直飛","換 3 次住處",FAM+"約 41–53 萬"],SN["dh-zl"]));}};
 D.at={short:"德奧版",name:"德奧版",render(){return vpage("at",ATBODY,()=>heroPlain("2027 年 7 月底・14 天・11 晚・慕尼黑進、維也納出","德奧版：林道＋薩爾斯堡＋維也納","林道一樣住 4 晚、過兒童節，之後不去瑞士，改到薩爾斯堡、Hallstatt 和維也納。去回都直飛，不用轉機。",["去回都直飛","換 3 次住處",FAM+"約 40–53 萬"],D.salzburg.hero));}};
 D.w15={short:"家人 A 版",name:"家人 A 版",render(){return vpage("wa",W15A,()=>heroPlain("2027 年 7 月底・15 天・12 晚・慕尼黑進、蘇黎世出","家人 A 版","家人提的版本：慕尼黑進，先到 Füssen、林道，後半段和瑞士版一樣去琉森和少女峰，從蘇黎世回台。",["家人提案","換 5 次住處",FAM+"約 47–64 萬"],D.de.hero));}};
@@ -2428,29 +2460,29 @@ function cmpInit(){
   cmpCols(0);
 }
 D.cmp={short:"其他版本",name:"其他版本",render(){
-  heroPlain("2027 年 7 月底・討論過的七個走法","其他版本","2026-11-29 定案的是德義版（威尼斯回，7 人）。之前討論過的瑞士版、德南版、德義版（慕尼黑回）、Zillertal 組合、德奧版和家人提的 A 版都收在這裡。這頁是總覽和比較，每一版的行程、機票和住宿在各自的頁面。除了定案版，金額都是一家五口。",["7 個版本","定案 7 人約 59–71 萬"],D.de.hero);
+  heroPlain("2027 年 7 月底・討論過的七個走法","其他版本","2026-11-29 定案的是德義版（威尼斯回，7 人）。之前討論過的瑞士版、德南版、德義版（慕尼黑回）、Zillertal 組合、德奧版和家人提的 A 版都收在這裡。這頁是總覽和比較，每一版的行程、機票和住宿在各自的頁面。除了定案版，金額都是一家五口。",["7 個版本","定案 7 人約 60–72 萬"],D.de.hero);
   const g=(k,t)=>'<a class="go" href="#'+VPAGE[k]+'">'+t+'</a>';
   const s=n=>'<span aria-label="'+n+' 顆星">'+"★".repeat(n)+'<span style="opacity:.25">'+"★".repeat(5-n)+'</span></span>';
   vtabCSS();setTimeout(cmpInit,0);
   return '<section><h2>所有版本</h2><div class="cards">'+VLIST.map(x=>'<a class="card" href="#'+VPAGE[x[0]]+'"><h3>'+x[1]+'</h3><p>'+x[2]+'</p><div class="price">'+(/7 人/.test(x[3])?'':FAM+' ')+x[3]+'</div></a>').join("")+'</div></section>'+
   sec("一張表看差異",cmpChkHTML()+'<p class="note" id="cmpNone" hidden>至少勾一個版本。</p><div id="cmpT">'+tbl(["",'<a class="go" href="#home">瑞士版</a>',g("de","德南版"),g("di","德義・慕尼黑回"),g("dv","德義・威尼斯回（定案）"),g("zl","Zillertal 組合"),g("at","德奧版"),g("wa","家人 A 版")],[
     ["天數","14 天・11 晚","15 天・12 晚","15 天・12 晚","15 天・12 晚","15 天・12 晚","14 天・11 晚","15 天・12 晚"],
-    ["日期（台灣）","7/25–8/7","7/25–8/8","7/25–8/8","7/25–8/8","7/25–8/8","7/25–8/7","7/25–8/8"],
+    ["日期（台灣）","7/25–8/7","7/25–8/8","7/25–8/8","7/24–8/7","7/25–8/8","7/25–8/7","7/25–8/8"],
     ["進出","蘇黎世進出","慕尼黑進出","慕尼黑進出","慕尼黑進、威尼斯出","慕尼黑進出","慕尼黑進、維也納出","慕尼黑進、蘇黎世出"],
     ["住哪裡","林道 4、琉森 4、少女峰 3","林道 4、Garmisch 3、慕尼黑 5","林道 4、Innsbruck 1、Ortisei 2、Bolzano 3、慕尼黑 2","林道 4、Bolzano 5、威尼斯 3（7 人）","林道 4、Zillertal 3、Bolzano 4、慕尼黑 1","林道 4、薩爾斯堡 3、Hallstatt 1、維也納 3","慕尼黑 1、Füssen 1、林道 2、琉森 4、Interlaken 3、蘇黎世 1"],
     ["換住處","<b>2 次</b>","<b>2 次</b>","4 次","<b>2 次</b>","3 次","3 次","5 次"],
     ["7/28 兒童節","前一晚住林道","前一晚住林道","前一晚住林道","前一晚住林道","前一晚住林道","前一晚住林道","前一晚住 Füssen，清晨要趕路"],
-    ["新天鵝堡","從林道當天來回","去 Garmisch 路上順路","想去就 7/29 從林道當天來回","7/29 林道租車當天來回","想去就 7/29 從林道當天來回","從林道當天來回","住 Füssen 但排不進去"],
+    ["新天鵝堡","從林道當天來回","去 Garmisch 路上順路","想去就 7/29 從林道當天來回","7/27 林道租車當天來回","想去就 7/29 從林道當天來回","從林道當天來回","住 Füssen 但排不進去"],
     ["主要玩什麼","交通博物館、Rigi、Pilatus、少女峰的齒軌火車","Zugspitze 齒軌火車、德意志博物館、紐倫堡鐵道博物館、樂高樂園","Innsbruck 老城、坐纜車看多洛米蒂（Seiser Alm、Seceda）、Bolzano 市集和老街、Ritten 小火車","林道兒童節、Innsbruck 老城、Bolzano 市集、Seiser Alm、Kids Active、Braies 湖＋Funbob，最後 3 晚威尼斯的運河、Rialto 市集、Burano","Zillertalbahn 窄軌火車、Zillertal 纜車、Innsbruck 老城、Seiser Alm、Bolzano 市集","Pfänder、薩爾斯堡老城、Schafberg 齒軌火車、湖區、維也納","前段慕尼黑、薩爾斯堡；後段和瑞士版一樣"],
-    ["交通","火車","火車；林道到 Garmisch 租車一天","火車＋公車","火車；7/29 林道租車 1 天、Bolzano 租車 3 天；威尼斯坐水上巴士","火車＋公車","火車；租車兩天","火車；7/27 一天跑三個地方"],
+    ["交通","火車","火車；林道到 Garmisch 租車一天","火車＋公車","火車；7/27 林道租車 1 天、Bolzano 租車 3 天；威尼斯坐水上巴士","火車＋公車","火車；租車兩天","火車；7/27 一天跑三個地方"],
     ["機票","要轉機：國泰經香港約 14 萬、新航經新加坡約 21 萬","<b>去回都直飛</b>，約 22 萬","<b>去回都直飛</b>，約 22 萬（和德南版同一張）","荷航經阿姆斯特丹轉機，7 人約 27.9 萬","<b>去回都直飛</b>，約 22 萬（和德南版同一張）","<b>去回都直飛</b>，約 23–26 萬","長榮直飛去、土航轉機回，約 24 萬"],
-    ["住宿","11 晚約 9–19 萬","12 晚約 8–14 萬","12 晚約 14–20 萬（Ortisei 最貴）","12 晚約 15.4–19.9 萬（7 人）","12 晚約 10–17 萬","11 晚約 8–13 萬","前段 3.0–5.4 萬，琉森和 Interlaken 同瑞士版"],
+    ["住宿","11 晚約 9–19 萬","12 晚約 8–14 萬","12 晚約 14–20 萬（Ortisei 最貴）","12 晚約 16.4–20.7 萬（7 人）","12 晚約 10–17 萬","11 晚約 8–13 萬","前段 3.0–5.4 萬，琉森和 Interlaken 同瑞士版"],
     ["4 歲","大部分可以；少女峰有幾項有年齡、身高限制","樂高樂園、遊戲樂園最適合；峽谷步道推車不能進","Seiser Alm 草原路平、能推車；沒有年齡、身高限制","同慕尼黑回；威尼斯到處是橋和階梯，推車要常常抬","山上遊樂場；Seiser Alm 草原路平、能推車","Hallstatt 鹽礦未滿 4 歲不能進","同瑞士版，但前 3 天很累"],
     ["最大的問題","瑞士物價高；不經香港就要搭新航","沒有瑞士的湖和雪山；只能 8/7 回","換 4 次住處；Ortisei 住宿貴","7 人帶 5 箱坐兩段火車；去回都要轉機；8 月威尼斯很熱、人多","多洛米蒂只看一天；蒸汽火車這幾天沒開","沒有瑞士的大山","前 3 天太趕"],
     ["吃（愛吃的人）",s(2),s(3),s(5),s(5),s(4),s(5),s(2)],
     ["市集、老街",s(3),s(4),s(4),s(5),s(4),s(5),s(3)],
     ["要走山路嗎","不用，都坐車","Garmisch 有峽谷步道","不用，坐纜車","不用，坐纜車","不用，坐纜車","幾乎不用","不用"],
-    ["<b>合計</b>","約 35–57 萬（改搭新航約 42–58 萬）","約 40–50 萬","約 45–55 萬","約 61–71 萬（7 人）","約 41–53 萬","約 40–53 萬","約 47–64 萬"]])+'</div>'+
+    ["<b>合計</b>","約 35–57 萬（改搭新航約 42–58 萬）","約 40–50 萬","約 45–55 萬","約 62–72 萬（7 人）","約 41–53 萬","約 40–53 萬","約 47–64 萬"]])+'</div>'+
     note("機票和住宿是 11/20–11/25 實查，其他是估計。勾選上面的版本，表裡只留勾選的那幾欄（會記在這台裝置上）。「吃」「市集、老街」兩列的星星和下面的評分表一樣。點表頭的名稱，可以看那一版的細節。"))+
   FOODSEC()+
   sec("怎麼選",ul([
@@ -2566,7 +2598,7 @@ P.zell=[47.324,12.794,"Zell am See"];
 Object.assign(ROUTE.czech,{stops:[["lindau","4 晚"],["krumlov","2 晚"],["prg","5 晚"]],via:["muc"],ends:[],back:"prg",legs:[["muc","lindau","land"],["lindau","krumlov","land"],["krumlov","prg","land"]],note:"慕尼黑機場進、布拉格機場出；7/30 林道到庫倫洛夫會經過慕尼黑。"});
 // 地點詳盡介紹（2026-11-25）：林道、琉森、少女峰、多洛米蒂收進同一頁，左邊選單切換地點；手機上選單變成頂端一排按鈕
 // 舊網址 #lindau、#luzern、#ilk、#dolo 照樣能開，顯示的就是這一頁的那個地點
-const PLACES=[["lindau","林道","德國・4 晚（7/26–7/30）","定案行程"],["innsbruck","Innsbruck","7/30 中途停 3 小時","定案行程"],["dolo","多洛米蒂","住 Bolzano 5 晚（7/30–8/4）","定案行程"],["venice","威尼斯","義大利・3 晚（8/4–8/7）","定案行程"],["luzern","琉森","瑞士・4 晚","其他版本（瑞士版）"],["ilk","少女峰","Interlaken 一帶・3 晚","其他版本（瑞士版）"],["munich","慕尼黑","德國・2 晚（慕尼黑回）","其他版本（德義慕尼黑回）"]];
+const PLACES=[["lindau","林道","德國・4 晚（7/25–7/29）","定案行程"],["innsbruck","Innsbruck","7/29 中途停 3 小時","定案行程"],["dolo","多洛米蒂","住 Bolzano 5 晚（7/29–8/3）","定案行程"],["venice","威尼斯","義大利・3 晚（8/3–8/6）","定案行程"],["luzern","琉森","瑞士・4 晚","其他版本（瑞士版）"],["ilk","少女峰","Interlaken 一帶・3 晚","其他版本（瑞士版）"],["munich","慕尼黑","德國・2 晚（慕尼黑回）","其他版本（德義慕尼黑回）"]];
 KIND.places="alp";
 Object.assign(NAVMAP,{places:"places",lindau:"places",luzern:"places",ilk:"places",dolo:"places",de:"places",ch:"places",snow:"places"});
 (function(){
@@ -2627,11 +2659,11 @@ function doloExtra(){
   return '<section><h2>地圖</h2><figure class="mapfig"><figcaption>景點（數字）和住的地方（A、B）</figcaption><div class="map" data-map="seg" data-k="dolo:spots" role="img" aria-label="多洛米蒂景點地圖"></div></figure>'+
     '<ol class="dl-key">'+DLSPOT.map(([i,t],j)=>'<li><i>'+(j+1)+'</i>'+t+'</li>').join("")+DLSTAY.map(([i,t,n],j)=>'<li><i class="st">'+"AB"[j]+'</i>住 '+t+'・'+n+'</li>').join("")+'</ol>'+
     note("位置是大約的（纜車站或景點中心），點景點名稱可以在下面的表或照片開 Google 地圖。電腦上可以拖曳、按 ＋－ 縮放。")+'</section>'+
-    plFinal("bz")+
-    sec("住宿（其他版本）",'<p>定案行程是 <b>Bolzano 住 5 晚</b>，表在上面。之前的版本是 Bolzano 3 晚加上山住 <b>Ortisei 2 晚</b>（Seiser Alm、Seceda 坐纜車就到）。</p>'+
+    LODGE11("bz")+
+    plOld(sec("住宿（其他版本）",'<p>定案行程是 <b>Bolzano 住 5 晚</b>，表在上面。之前的版本是 Bolzano 3 晚加上山住 <b>Ortisei 2 晚</b>（Seiser Alm、Seceda 坐纜車就到）。</p>'+
       ul(["<b>Ortisei</b>：住合作住宿可以拿 Val Gardena Guest Pass，區內公車免費；選纜車站（Seceda、Seiser Alm）走得到的",
         "<b>Bolzano</b>：住老城或火車站附近，拖行李最方便；老城有 ZTL 限行區，租車的話要選有停車位的"])+
-      note("實查的房間和價格（Booking，2 大 3 小一間房）在"+V+"頁的「住宿」表。"))+
+      note("那時查的房間和價格（Booking，2 大 3 小一間房）在其他版本頁的「住宿」表。")),"其他版本的住法（Bolzano 3 晚＋Ortisei 2 晚）")+
     sec("親子飯店（Kinderhotel，有 kids club）",'<p>南提洛有很多親子飯店，白天可以把小孩交給飯店的 kids club。2026-11-25 查了 4 間，結論是<b>貴很多，而且 8 月不接只住 2 晚</b>，所以'+V+'還是維持 Bolzano＋Ortisei 公寓的住法。</p>'+
       tbl(["","Familienhotel Huber","Biancaneve Family Hotel","Cavallino Bianco","Family Resort Rainer"],[
         ["在哪裡",gmq("Vals","Familienhotel Huber Vals")+"（Mühlbach 上方的小村）",gmq("Selva","Biancaneve Family Hotel Selva")+"（Val Gardena 最裡面）",gmq("Ortisei 鎮上","Cavallino Bianco Ortisei"),gmq("Sesto","Family Resort Rainer Sexten")+"（Tre Cime 旁）"],
@@ -2647,16 +2679,42 @@ function doloExtra(){
         ["吃","約 4.3 萬（估計）","約 0.3 萬（大人的酒和咖啡，估計）"],
         ["交通","0（客人卡坐公車火車免費）","約 1.1–1.8 萬（要租車，估計）"],
         {cells:["合計","<b>約 13 萬</b>","<b>約 28 萬</b>"],total:1}])+
-      note("小孩明年是 12、8、4 歲。4 歲進得了 Biancaneve 的 Mini Club（3–12 歲）和 Cavallino Bianco 的兒童班（3.5 歲起），12 歲超過 Huber 的 0–11 歲，訂之前要問飯店。不住親子飯店也可以用 Ortisei 公營的 Kids Active（6–12 歲，見"+V+"頁 8/4）。來源：Booking、familotel.com、italyfamilyhotels.it、familygo.eu、cavallino-bianco.com（2026-11-25 查）。在"+V+"頁的「自己算總價」可以勾「改住 Huber」看總價怎麼變。"));
+      note("小孩明年是 12、8、4 歲。4 歲進得了 Biancaneve 的 Mini Club（3–12 歲）和 Cavallino Bianco 的兒童班（3.5 歲起），12 歲超過 Huber 的 0–11 歲，訂之前要問飯店。不住親子飯店也可以用 Ortisei 公營的 Kids Active（6–12 歲，見"+V+"頁 8/2）。來源：Booking、familotel.com、italyfamilyhotels.it、familygo.eu、cavallino-bianco.com（2026-11-25 查）。在"+V+"頁的「自己算總價」可以勾「改住 Huber」看總價怎麼變。"));
 }
 // 定案住宿放進地點頁（2026-11-30）：7 人表共用 di.js 的 DV7ROWS；11 人表 LODGE11 公開版會是空字串
 function plFinal(k){
   const R=DV7ROWS('<a class="go" href="#lindau">林道</a>'),r=R[k],V='<a class="go" href="#vven">定案行程</a>';
   const t=tbl(["住宿","位置","房型","評分","總價（含稅）"],r.map(x=>{const c=(x.cells||x).slice(1);return x.cls?{cells:c,cls:x.cls}:c;}));
-  const h={li:"定案住宿：林道 7/26–7/30・4 晚（7 人，2026-11-29 Booking 實查）",bz:"定案住宿：Bolzano 7/30–8/4・5 晚（7 人，2026-11-29 Booking 實查）",ve:"定案住宿：威尼斯 8/4–8/7・3 晚（7 人，2026-11-29 Booking 實查）"}[k];
+  const h={li:"住宿：林道 7/25–7/29・4 晚（7 人，2026-11-30 Booking 實查）",bz:"定案住宿：Bolzano 7/29–8/3・5 晚（7 人，2026-11-30 Booking 實查）",ve:"定案住宿：威尼斯 8/3–8/6・3 晚（7 人，2026-11-30 Booking 實查）"}[k];
   const n={li:"4 大 3 小（12、8、4 歲）、價格含稅、未登入；只列有洗衣機和免費停車的整層公寓。",bz:"4 大 3 小、價格含稅、未登入；只列有停車位的（要租車）。",ve:"4 大 3 小、價格含稅、未登入；威尼斯本島沒有車，住離火車站近的拖行李比較輕鬆。"}[k];
   return sec(h,t+note(n+"整趟的每日行程和花費在"+V+"頁。"))+(k==="li"?"":LODGE11(k));
 }
+// 林道 5 人住法（2026-11-30）：私人說明放在 SIS 標記裡，公開版只剩後面的通用文字
+function plLi5(){
+  const D={h:"（阿公阿嬤另外住）",n:"阿公阿嬤另外住，這 4 晚只訂 5 人。",d:["","","",""]};
+  const L=i=>"林道市區"+D.d[i];
+  const t=tbl(["住宿","位置","房型","評分","4 晚總價（含稅）"],[
+    {cells:[bk("Hotel Spiegel Garni","de/spiegel-garni-lindau.zh-tw.html","2027-07-25","2027-07-29"),L(0),"2 間 Deluxe 家庭房（各 4 床，含沙發床）；含早餐，可免費取消、到店付","9.2（461 則）","6.9 萬"],cls:"rec"},
+    [bk("An den Ufergärten Lindau","de/an-den-ufergarten-lindau.zh-tw.html","2027-07-25","2027-07-29"),L(1),"整間兩房 75 m² 湖景公寓、有廚房；Booking 只顯示 2 張大床，5 人床位訂前要確認","7.8（10 則）","5.8 萬"],
+    [bk("Anker Self-Check-In Hotel","de/anker-lindau.zh-tw.html","2027-07-25","2027-07-29"),L(2),"雙人房＋三人房，無早餐、自助入住","7.3（1,086 則）","7.3 萬"],
+    [bk("Hotel Schöngarten garni","de/schongarten.zh-tw.html","2027-07-25","2027-07-29"),L(3),"2 間雙人房（其中一間有沙發床）；含早餐","9.2（769 則）","8.2 萬"]
+  ]);
+  return sec("另一種住法：林道只住 5 人"+D.h,t+note("2 大 3 小（12、8、4 歲）、7/25–7/29、價格含稅、未登入，2026-11-30 Booking 實查。"+D.n+"目前推薦還是上面的 7 人住法，這是備選。"));
+}
+// 林道「住遠一點＋租車」備選（2026-11-30）：私人距離放在 SIS 標記裡
+function plLiFar(){
+  const F=["","",""];
+  const t=tbl(["住法","住宿","位置","租車","住宿＋租車"],[
+    ["現在推薦",bk("SiOUX 設計公寓","de/sioux-stilvolles-designapartment-am-bodensee.zh-tw.html","2027-07-25","2027-07-29")+"<br><small>7.2 萬、8.7 分</small>","離林道市中心 2 公里，門口就是 Enzisweiler 火車站"+F[2],"只有 7/27 租一天 Touran 去新天鵝堡，約 0.9 萬","約 8.1 萬"],
+    {cells:["住 Friedrichshafen 郊區＋租車 3 天",bk("EntdeckerFERIEN am Bodensee","de/entdeckerferien-am-bodensee.zh-tw.html","2027-07-25","2027-07-29")+"<br><small>3.5 萬、8.6 分、4 房 83 m²、有洗衣機、免費停車</small>","Friedrichshafen 西邊的 Kluftern，門口 10 m 就是 Kluftern 火車站；開車到林道約 35 分鐘，坐火車約 1 小時、換 1 次（每小時一班）"+F[0],"7/26–7/29 FDH 機場 VW Touran 三天 383–402 美元（約 1.3 萬），加多開的油錢、停車約 0.3 萬（估計）","<b>約 5.1 萬（省約 3 萬）</b>"],cls:"rec"},
+    ["住 Wangen＋租車 3 天",bk("Wangen 4 房公寓","de/beautiful-4-bedroom-apartment-in-wangen.zh-tw.html","2027-07-25","2027-07-29")+"<br><small>3.9 萬、8.9 分、4 房 7 床 85 m²、1 衛浴、有洗衣機、免費停車</small>","Wangen im Allgäu 老城附近；開車到林道約 30 分鐘（估計）；附近的火車還沒查"+F[1],"同上，約 1.6 萬","約 5.5 萬（省約 2.6 萬）"]]);
+  return sec("另一種住法：住遠一點＋租車（7 人，2026-11-30 實查）",t+note("住宿是 Booking、租車是 KAYAK 2026-11-30 用 7/25–7/29 查的，價格含稅、未登入；車程是 OSRM 路線估計，不含塞車。")+ul([
+    "Touran 7 人坐滿只能放 1 個大箱子，所以 7/25 到、7/29 走那兩天行李還是要坐火車或叫計程車；EntdeckerFERIEN 門口就有火車站，比較方便",
+    "7/28 兒童節林道島上很難停車，那天建議坐火車進島",
+    "每天要開車進林道，晚上回來也要開車；SiOUX 坐火車 5 分鐘就到島上"]));
+}
+// 舊的住宿表收合起來（2026-11-30 整理）
+const plOld=(html,title)=>html.replace(/^<section><h2>[^<]*<\/h2>/,'<section><details><summary style="cursor:pointer;font-weight:600">'+title+'（點開看）</summary>').replace(/<\/section>$/,'</details></section>');
 // 林道：博登湖周邊還可以去（2026-11-27）
 function liExtra(){
   return sec("博登湖周邊還可以去（2026-11-27 新增）",'<p>上面是原本排進行程的景點。下面這些都在林道附近，不用爬山，可以在<a class="go" href="#pick">景點勾選</a>頁一起勾。</p>'+
@@ -2678,7 +2736,7 @@ D.places={short:"地點詳盡介紹",name:"地點詳盡介紹",render(){return D
     D[k].render=function(){
       let body=f.call(this,k);
       if(k==="dolo") body=body.replace('<section><h2>照片</h2>',doloExtra()+'<section><h2>照片</h2>');
-      if(k==="lindau") body=body.replace(/(<section><h2>住宿選擇（)/,liExtra()+plFinal("li")+"$1");
+      if(k==="lindau") body=body.replace(/<section><h2>住宿選擇（[\s\S]*?<\/section>/,m=>liExtra()+plFinal("li")+plLi5()+plLiFar()+plOld(m,"之前查的林道住宿（2026-11-20，5 人，沒查洗衣；僅供參考）"));
       return plWrap(k,body);
     };
   }
@@ -2732,13 +2790,13 @@ Object.assign(KIDS,{ib_old:"4、8、12 歲都可以；老城平路，可以推�
   mu_mar:"4、8、12 歲都可以",mu_vikt:"4、8、12 歲都可以；人多，推車要小心",mu_dm:"4、8、12 歲都可以",mu_vz:"4、8、12 歲都可以；火車控必去",mu_eis:"4、8、12 歲都可以；只是看人衝浪，水流很急，小孩不要靠近水邊",
   ve_canal:"4、8、12 歲都可以；船上人多，4 歲要抱好",ve_rialto:"4、8、12 歲都可以；橋是階梯，推車要抬",ve_mkt:"4、8、12 歲都可以",ve_sm:"4、8、12 歲都可以；8 月中午很曬",ve_bur:"4、8、12 歲都可以；坐船要一段時間"});
 Object.assign(SEG,{
-  innsbruck:{stay:null,title:"Innsbruck",h1:"Innsbruck・山就在城市背後",eyebrow:"定案行程・7/30 中途停約 3 小時（不過夜）",lead:"7/30 從林道坐火車去 Bolzano，中午在 Innsbruck 下車，行李放車站置物櫃，走路 15 分鐘到黃金屋頂老城吃午餐，下午再坐直達 RJ 到 Bolzano。",
+  innsbruck:{stay:null,title:"Innsbruck",h1:"Innsbruck・山就在城市背後",eyebrow:"定案行程・7/29 中途停約 3 小時（不過夜）",lead:"7/29 從林道坐火車去 Bolzano，中午在 Innsbruck 下車，行李放車站置物櫃，走路 15 分鐘到黃金屋頂老城吃午餐，下午再坐直達 RJ 到 Bolzano。",
     tags:["奧地利","停 3 小時","行李寄車站"],photo:()=>SN["zl-3"],
-    days:[["7/30（五）09:19–12:10","Lindau-Reutin 坐區間車到 Feldkirch，換 EC 163 Transalpin（有全景車廂）到 Innsbruck；Feldkirch 只有 5 分鐘換車"],["12:10–15:28","行李放車站北邊地下道的 Tamburi 置物櫃（可上網預約），走路到黃金屋頂老城、Maria-Theresien-Straße；午餐 Stiftskeller（大、可以坐久）"],["15:28–17:27","直達 RJ 87 到 Bolzano，不用換車"],["（其他版本）","慕尼黑回版住 1 晚：傍晚坐 Hungerburgbahn 和 Nordkette 纜車上山"]],
+    days:[["7/29（四）09:19–12:10","Lindau-Reutin 坐區間車到 Feldkirch，換 EC 163 Transalpin（有全景車廂）到 Innsbruck；Feldkirch 只有 5 分鐘換車"],["12:10–15:28","行李放車站北邊地下道的 Tamburi 置物櫃（可上網預約），走路到黃金屋頂老城、Maria-Theresien-Straße；午餐 Stiftskeller（大、可以坐久）"],["15:28–17:27","直達 RJ 87 到 Bolzano，不用換車"],["（其他版本）","慕尼黑回版住 1 晚：傍晚坐 Hungerburgbahn 和 Nordkette 纜車上山"]],
     spots:()=>[
-      ["ib_old","黃金屋頂老城","7/30","老城中心的金色屋簷陽台，周圍是彩色老房子和拱廊","住市中心走路就到","免費",SN["zl-3"],"Goldenes Dachl Innsbruck"],
-      ["ib_hung","Hungerburgbahn＋Nordkette 纜車","7/30","從老城旁的 Congress 站坐登山纜車，再換 Nordkette 纜車上山，看整座城和山谷","老城走路約 5 分鐘到 Congress 站","票價未查；天氣不好就只坐到 Hungerburg",SN["pl-1"],"Hungerburgbahn Congress Innsbruck"],
-      ["ib_zoo","Alpenzoo 阿爾卑斯動物園","7/30","只養阿爾卑斯山的動物：野山羊、熊、狼、猞猁","Hungerburgbahn 的 Alpenzoo 站下車","票價未查",SN["pl-2"],"Alpenzoo Innsbruck"],
+      ["ib_old","黃金屋頂老城","7/29","老城中心的金色屋簷陽台，周圍是彩色老房子和拱廊","住市中心走路就到","免費",SN["zl-3"],"Goldenes Dachl Innsbruck"],
+      ["ib_hung","Hungerburgbahn＋Nordkette 纜車","7/29","從老城旁的 Congress 站坐登山纜車，再換 Nordkette 纜車上山，看整座城和山谷","老城走路約 5 分鐘到 Congress 站","票價未查；天氣不好就只坐到 Hungerburg",SN["pl-1"],"Hungerburgbahn Congress Innsbruck"],
+      ["ib_zoo","Alpenzoo 阿爾卑斯動物園","7/29","只養阿爾卑斯山的動物：野山羊、熊、狼、猞猁","Hungerburgbahn 的 Alpenzoo 站下車","票價未查",SN["pl-2"],"Alpenzoo Innsbruck"],
       ["ib_swar","施華洛世奇水晶世界（備案）","—","Wattens，水晶藝術館和花園；這次只住一晚，排不太進去","從 Innsbruck 坐車約 20–30 分鐘（估計）","票價未查",D.tirol.spots[1][3][0],"Swarovski Kristallwelten Wattens"]]},
   munich:{stay:"munich",title:"慕尼黑",h1:"慕尼黑・市集與博物館",eyebrow:"德義版（慕尼黑回）・8/5–8/7・2 晚",lead:"最後兩晚住慕尼黑：下午逛 Viktualienmarkt 市集，隔天去德意志博物館或交通中心看老火車，8/7 中午長榮直飛回台。",
     tags:["德國","2 晚","慕尼黑回才住"],photo:()=>SN["pl-3"],
@@ -2749,15 +2807,15 @@ Object.assign(SEG,{
       ["mu_dm","德意志博物館","8/6","河中小島上的大型科學博物館：飛機、船、礦坑","老城走路約 15 分鐘，或坐電車","票價未查",SN["pl-4"],"Deutsches Museum München"],
       ["mu_vz","德意志博物館交通中心","8/6","老火車、電車和汽車，火車控必去","地鐵 Schwanthalerhöhe 站","大人 €11、6–17 歲 €7（之前查的價格）",D.de.spots[3][3][0],"Verkehrszentrum Deutsches Museum"],
       ["mu_eis","英國花園與 Eisbach 衝浪","8/6","城市公園裡的人工浪，整天有人在河上衝浪；草地大，小孩可以跑","老城走路約 15 分鐘","免費",SN["pl-5"],"Eisbachwelle München"]]},
-  venice:{stay:"venice",title:"威尼斯",h1:"威尼斯・運河與市集",eyebrow:"定案行程・8/4–8/7・3 晚",lead:"最後三晚住威尼斯：8/4 從 Bolzano 坐火車來，坐水上巴士沿大運河看一圈，早上逛 Rialto 市集，坐船去 Burano，8/7 從威尼斯機場坐荷航回台。",
+  venice:{stay:"venice",title:"威尼斯",h1:"威尼斯・運河與市集",eyebrow:"定案行程・8/3–8/6・3 晚",lead:"最後三晚住威尼斯：8/3 從 Bolzano 坐火車來，坐水上巴士沿大運河看一圈，早上逛 Rialto 市集，坐船去 Burano，8/6 從威尼斯機場坐荷航回台。",
     tags:["義大利","3 晚","7 人"],photo:()=>SN["dh-dv"],
-    days:[["8/4（三）","早上 Bolzano 還車，坐火車約 3 小時（Verona 換車）到 Santa Lucia 車站；傍晚坐 1 號水上巴士沿大運河看夕陽"],["8/5（四）","聖馬可廣場、總督宮（先上網訂票）；中午熱就回住處休息，傍晚吃 Cicchetti"],["8/6（五）","早上 Rialto 市集和 Rialto 橋；下午從 Fondamente Nove 坐船去 Burano 彩色島"],["8/7（六）","坐機場公車或水上巴士到機場，荷航 11:45 或 14:00 起飛"]],
+    days:[["8/3（二）","早上 Bolzano 還車，坐火車約 3 小時（Verona 換車）到 Santa Lucia 車站；傍晚坐 1 號水上巴士沿大運河看夕陽"],["8/4（三）","聖馬可廣場、總督宮（先上網訂票）；中午熱就回住處休息，傍晚吃 Cicchetti"],["8/5（四）","早上 Rialto 市集和 Rialto 橋；下午從 Fondamente Nove 坐船去 Burano 彩色島"],["8/6（五）","坐機場公車或水上巴士到機場，荷航 11:45 或 14:00 起飛"]],
     spots:()=>[
-      ["ve_canal","大運河（1 號水上巴士）","8/4","從火車站坐慢船沿大運河到聖馬可，兩邊都是老宮殿","火車站前就是 Ferrovia 碼頭","票價要再查",SN["dh-dv"],"Vaporetto Linea 1 Ferrovia Venezia"],
-      ["ve_rialto","Rialto 橋","8/6","大運河上最有名的石橋，橋上是小店","水上巴士 Rialto 站","免費",SN["dv-2"],"Ponte di Rialto"],
-      ["ve_mkt","Rialto 市集","8/6","早上的魚市和蔬果攤，愛吃的人一定要去（營業日未實查）","Rialto 橋旁","免費",SN["dv-1"],"Mercato di Rialto"],
-      ["ve_sm","聖馬可廣場","8/5","教堂、鐘樓和廣場；趁早去人比較少","Rialto 走路約 10 分鐘","廣場免費；鐘樓、教堂另外買票",SN["pl-6"],"Piazza San Marco"],
-      ["ve_bur","Burano 彩色島","8/6","每一棟房子都漆不同顏色的小漁村","Fondamente Nove 碼頭坐船（班次、時間要再查）","船票另計",SN["pl-7"],"Burano"]]}
+      ["ve_canal","大運河（1 號水上巴士）","8/3","從火車站坐慢船沿大運河到聖馬可，兩邊都是老宮殿","火車站前就是 Ferrovia 碼頭","票價要再查",SN["dh-dv"],"Vaporetto Linea 1 Ferrovia Venezia"],
+      ["ve_rialto","Rialto 橋","8/5","大運河上最有名的石橋，橋上是小店","水上巴士 Rialto 站","免費",SN["dv-2"],"Ponte di Rialto"],
+      ["ve_mkt","Rialto 市集","8/5","早上的魚市和蔬果攤，愛吃的人一定要去（營業日未實查）","Rialto 橋旁","免費",SN["dv-1"],"Mercato di Rialto"],
+      ["ve_sm","聖馬可廣場","8/4","教堂、鐘樓和廣場；趁早去人比較少","Rialto 走路約 10 分鐘","廣場免費；鐘樓、教堂另外買票",SN["pl-6"],"Piazza San Marco"],
+      ["ve_bur","Burano 彩色島","8/5","每一棟房子都漆不同顏色的小漁村","Fondamente Nove 碼頭坐船（班次、時間要再查）","船票另計",SN["pl-7"],"Burano"]]}
 });
 function plPage(k){
   const S=SEG[k];
@@ -2765,7 +2823,7 @@ function plPage(k){
   const i=PLACES.findIndex(x=>x[0]===k),prev=PLACES[i-1],next=PLACES[i+1],vk=k==="munich"?"vdi":"vven";
   const V='<a class="go" href="#'+vk+'">'+(k==="munich"?"德義版（慕尼黑回）":"定案行程")+'</a>';
   return sec("這幾天怎麼排",tbl(["日期","安排"],S.days)+note("完整的每日行程、機票和整趟花費在"+V+"頁。"))+
-    segMaps(k).replace("2027 年 7 月底實際日期","2027 年實際日期")+segSpots(k)+(k==="munich"?muExtra():"")+(S.stay?stayCity(S.stay):"")+(k==="venice"?LODGE11("ve"):"")+
+    segMaps(k).replace("2027 年 7 月底實際日期","2027 年實際日期")+segSpots(k)+(k==="munich"?muExtra():"")+(k==="venice"?LODGE11("ve")+plOld(stayCity("venice"),"之前查的威尼斯住宿（7 人，沒查洗衣；僅供參考）"):S.stay?stayCity(S.stay):"")+
     '<section class="seg-nav">'+(prev?'<a class="card" href="#'+prev[0]+'"><h3>← '+prev[1]+'</h3></a>':'')+'<a class="card" href="#'+vk+'"><h3>'+(k==="munich"?"回到德義版（慕尼黑回）":"回到定案行程")+'</h3><p>每日行程、機票、花費</p></a>'+(next?'<a class="card" href="#'+next[0]+'"><h3>'+next[1]+' →</h3></a>':'')+'</section>';
 }
 // 慕尼黑：其他景點（2026-11-27）
